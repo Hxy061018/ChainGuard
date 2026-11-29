@@ -7,4 +7,4 @@ if (length(missing)) {
   cat("All packages already installed.\n")
 }
 
-cat("Setup complete. Run app.R in RStudio or use shiny::runApp(\".\").\n")
+cat("Setup complete. Next: open app.R in RStudio and click Run App; to rebuild data run prep.R.\n")

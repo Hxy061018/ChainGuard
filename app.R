@@ -4,6 +4,7 @@ library(DT)
 library(tidyverse)
 library(leaflet)
 
+# Three frozen snapshots: fact table, scores, optimizer
 load("data/app_data.RData")
 
 if (file.exists("data/app_scores.RData")) {
@@ -43,6 +44,7 @@ theme_cg_xy <- function() {
   theme_cg() + theme(axis.title = element_text(size = 9, colour = "#486970"))
 }
 
+# Placeholder plot for empty data so the page never errors
 empty_plot <- function(msg = "No records under the current filter") {
   ggplot() +
     annotate("text", x = 0, y = 0, label = msg, colour = "#71898d", size = 3.5) +
@@ -199,6 +201,7 @@ empty_pool <- function() {
     predicted_risk = numeric(), risk_rank = integer())
 }
 
+# Store pool: latest valid inspection per store, plus score and rank
 build_pool <- function(x, city, scores_city) {
   ids <- scores_city$store_uid
   xx <- x %>% filter(store_uid %in% ids)
@@ -480,6 +483,7 @@ server <- function(input, output, session) {
     build_pool(x, input$city, scores_city())
   })
 
+# Store search: top 500 by score by default, at most 200 when searching
   store_search <- reactive({
     p <- pool() %>% filter(!is.na(predicted_risk))
     q <- if (is.null(input$store_query)) "" else trimws(input$store_query)
@@ -573,6 +577,7 @@ server <- function(input, output, session) {
   output$timeline <- renderPlot({
     e <- store_events()
     if (nrow(e) == 0) return(empty_plot("No inspection records for this store"))
+# Shenzhen plots severity %, New York plots raw deduction points
     sz <- input$city == "Shenzhen"
     z <- e %>% tail(n = 8) %>%
       mutate(sev_raw = if (sz)
@@ -667,6 +672,7 @@ server <- function(input, output, session) {
                          as.character(as_of) == as.character(input$plan_date))
   })
 
+# K = floor(hours / 3); top K by score, ties broken by store_uid
   plan_selected <- reactive({
     q <- plan_candidates()
     k <- min(nrow(q), floor((input$plan_hours + 1e-10) / 3))

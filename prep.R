@@ -1,33 +1,7 @@
-# ============================================================
-#  ChainGuard —— 数据准备：把 CSV 汇总成三个 RData
-#
-#  1. 事实表   data/01_fact_input/       -> data/app_data.RData
-#  2. 分数     data/02_scores_input/     -> data/app_scores.RData
-#  3. 优化器   data/03_optimizer_input/  -> data/app_optimizer.RData
-#
-#  用法  在本文件夹下：Rscript prep.R
-#        RStudio：打开 prep.R，点 Source（或 source("prep.R")）
-#
-#  上游目录放在别处时，用环境变量指过去：
-#        set CG_PRED_DIR=D:\somewhere\02_scores_input
-#        set CG_OPT_DIR=D:\somewhere\03_optimizer_input
-#
-#  只运行 app 不需要这个脚本：三个 RData 已经随包提供。
-#  全流程约 45 秒（R 4.6.1 本机实测）。
-# ============================================================
-
+# Rebuild the three RData files from the three input folders under data/
 library(tidyverse)
 
-if (!file.exists("app.R")) {
-  stop("请在 ChainGuard 包根目录下运行（能看到 app.R 的那个目录）。", call. = FALSE)
-}
-t0 <- Sys.time()
-
-
-# ============================================================
-#  1. 事实表  ->  data/app_data.RData
-# ============================================================
-
+# 1/3 Fact table: read 8 CSVs, save app_data.RData
 base <- "data/01_fact_input"
 
 need <- c("store_uid", "store_name", "market", "date", "publication_date",
@@ -50,9 +24,10 @@ rm(fact_grade, fact_daily)
 
 chains <- read_csv(file.path(base, "nyc_relapse_chains.csv"), show_col_types = FALSE)
 
+# Keep ZIP codes as text so they are not parsed as numbers
 zip <- read_csv(file.path(base, "nyc_311_zip_monthly.csv"), show_col_types = FALSE) %>%
   mutate(month = as.Date(month),
-         zipcode = as.character(zipcode))   # 邮编按字符处理，避免被当成数字
+         zipcode = as.character(zipcode))
 
 weather <- read_csv(file.path(base, "weather_daily.csv"), show_col_types = FALSE) %>%
   mutate(date = as.Date(date))
@@ -87,14 +62,11 @@ cat("samples:", nrow(samples), " disposal cases:", nrow(disposal), "\n")
 cat("chains:", nrow(chains), " zip:", nrow(zip), " weather:", nrow(weather), "\n")
 cat("file size (MB):", round(file.info("data/app_data.RData")$size / 1024^2, 1), "\n")
 
-# ============================================================
-#  2. 分数  ->  data/app_scores.RData
-# ============================================================
-
+# 2/3 Scores: read frozen predictions, recompute curves and evidence, save app_scores.RData
 pred_root <- Sys.getenv("CG_PRED_DIR", file.path("data", "02_scores_input"))
 if (!dir.exists(pred_root)) {
-  stop("第 2 段需要分数输入目录，默认 data/02_scores_input/。\n",
-       "只运行 app 不需要它：data/app_scores.RData 已经随包提供。",
+  stop("Stage 2 needs the scores input folder, default data/02_scores_input/.\n",
+       "Running the app does not need it: data/app_scores.RData ships with the package.",
        call. = FALSE)
 }
 
@@ -124,7 +96,6 @@ if (file.exists(curve_file)) {
               hits_per_100 = hits_per_100_visits,
               coverage)
 } else {
-  # 与上面 CSV 同一份冻结结果的备份；区间列下面会算，这里先留 NA
   curve <- tribble(
     ~city,       ~capacity, ~hits_per_100, ~coverage,
     "Shenzhen",       0.01, 90.102, 0.1370,
@@ -145,6 +116,7 @@ if (file.exists(curve_file)) {
 
 caps <- sort(unique(curve$capacity))
 
+# Resample whole month blocks 400 times to get 95% intervals for the yield points
 month_block_ci <- function(slug, capacities, draws = 400) {
   d <- readr::read_csv(file.path(pred_root, paste0("test_predictions_", slug, ".csv")),
                        show_col_types = FALSE, progress = FALSE) %>%
@@ -174,6 +146,7 @@ month_block_ci <- function(slug, capacities, draws = 400) {
          coverage_hi  = apply(out[, nc + seq_len(nc), drop = FALSE], 2, quantile, .975))
 }
 
+# Fixed seed so the intervals can be reproduced
 set.seed(20261116)
 ci <- bind_rows(
   month_block_ci("shenzhen", caps) %>% mutate(city = "Shenzhen"),
@@ -181,6 +154,7 @@ ci <- bind_rows(
 
 yield_curve <- curve %>% left_join(ci, by = c("city", "capacity"))
 
+# Check against the frozen review table and warn when the gap exceeds 3 points
 frozen_bs <- list(
   Shenzhen   = file.path(pred_root, "precision_ci_shenzhen.csv"),
   "New York" = file.path(pred_root, "precision_ci_new_york.csv"))
@@ -193,11 +167,11 @@ for (city in names(frozen_bs)) {
   got <- yield_curve %>%
     filter(.data$city == !!city, capacity %in% c(0.05, 0.10)) %>%
     transmute(capacity, got_lo = 100 * precision_lo, got_hi = 100 * precision_hi)
-  cat("\n[check]", city, "月份块区间（本脚本复算 vs 复核报告）\n")
+  cat("\n[check]", city, "month-block intervals (this script vs frozen review)\n")
   print(left_join(got, ref, by = "capacity") %>%
           mutate(across(c(got_lo, ref_lo, got_hi, ref_hi), \(x) round(x, 1))))
   if (any(abs(got$got_lo - ref$ref_lo) > 3 | abs(got$got_hi - ref$ref_hi) > 3)) {
-    warning("复算区间与冻结复核表的差距超过 3 个百分点，请检查 test_predictions 是否换过。")
+    warning("Recomputed intervals differ from the frozen review table by more than 3 points; check whether test_predictions changed.")
   }
 }
 
@@ -261,6 +235,7 @@ evidence_city <- function(slug, city) {
   blocks <- read_frozen(file.path(pred_root, paste0("eval_block_importance_", slug, ".csv"))) %>%
     transmute(block, n_features, ap_drop_pp = 100 * AP_drop)
 
+  # Cumulative capture: share of positives found at each inspection share
   capture <- local({
     o <- order(-test$predicted_risk)
     yy <- test$y[o]
@@ -296,14 +271,11 @@ cat("evidence:", paste(names(evidence), collapse = ", "), "\n")
 cat("test metrics (Shenzhen):\n")
 print(evidence$Shenzhen$test)
 
-# ============================================================
-#  3. 优化器  ->  data/app_optimizer.RData
-# ============================================================
-
+# 3/3 Optimizer: read the frozen packs, trim and aggregate, save app_optimizer.RData
 opt_root <- Sys.getenv("CG_OPT_DIR", file.path("data", "03_optimizer_input"))
 if (!dir.exists(opt_root)) {
-  stop("第 3 段需要优化输入目录，默认 data/03_optimizer_input/。\n",
-       "只运行 app 不需要它：data/app_optimizer.RData 已经随包提供。",
+  stop("Stage 3 needs the optimizer input folder, default data/03_optimizer_input/.\n",
+       "Running the app does not need it: data/app_optimizer.RData ships with the package.",
        call. = FALSE)
 }
 
@@ -363,6 +335,7 @@ tables <- list(
 selected_hist <- read_opt("selected_history_records.csv") %>%
   transmute(city, split, district)
 
+# District split: candidates and selections counted by district
 hist_dist <- history %>%
   count(city, split, district, name = "candidate") %>%
   full_join(selected_hist %>% count(city, split, district, name = "selected"),
@@ -373,6 +346,7 @@ hist_dist <- history %>%
          selected_share = selected / sum(selected)) %>%
   ungroup()
 
+# Check 1: selected counts per split must match the frozen summary
 for (i in seq_len(nrow(tables$historical_summary))) {
   s <- tables$historical_summary[i, ]
   got <- sum(hist_dist$selected[hist_dist$city == s$city & hist_dist$split == s$split])
@@ -381,6 +355,7 @@ for (i in seq_len(nrow(tables$historical_summary))) {
 }
 tables$historical_districts <- hist_dist
 
+# Check 2: top-12 lists for both cities must match the frozen default plans
 for (slug in c("shenzhen", "new_york")) {
   plan <- read_opt(paste0("plan_snapshot_", slug, ".csv"))
   top <- snapshot %>%
@@ -396,17 +371,13 @@ for (slug in c("shenzhen", "new_york")) {
 opt <- list(config = config, excluded = excluded, snapshot = snapshot,
             history = history, labels = labels, tables = tables)
 
-save(opt, file = "data/app_optimizer.RData")   # 与第 1、2 段一致：save() + load()
+save(opt, file = "data/app_optimizer.RData")
 
 cat("snapshot rows:", nrow(snapshot), " history rows:", nrow(history),
     " labels:", nrow(labels), " excluded:", nrow(excluded), "\n")
 cat("file size (MB):", round(file.info("data/app_optimizer.RData")$size / 1024^2, 1), "\n")
 
-# ============================================================
-#  完成
-# ============================================================
 for (f in file.path("data", c("app_data.RData", "app_scores.RData", "app_optimizer.RData"))) {
   if (file.exists(f)) cat(sprintf("%-24s %8.2f MB\n", basename(f), file.info(f)$size / 1024^2))
 }
-cat(sprintf("\n全部完成，用时 %.1f 秒。下一步：在 RStudio 打开 app.R 运行应用。\n",
-            as.numeric(difftime(Sys.time(), t0, units = "secs"))))
+cat("Done\n")
