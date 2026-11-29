@@ -1,0 +1,10 @@
+.Rhistory
+.Rproj.user/
+.RData
+__pycache__/
+.venv/
+analysis/*.html
+prediction/features/
+prediction/models/
+prediction/predictions/
+prediction/evaluation/

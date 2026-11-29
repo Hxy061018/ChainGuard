@@ -1,0 +1,27 @@
+﻿city,store_uid,store_name,predicted_risk,reason
+shenzhen,SZD-9d8dad3d9d84540a209b,深圳市未停餐饮有限责任公司,0.0185086611168476,latest_raw_result_invalid_or_conflicting
+shenzhen,SZD-0446d92f8828c8575ba4,深圳市福田区李记粉匠小吃店,0.0110792375633295,latest_raw_result_invalid_or_conflicting
+shenzhen,SZD-753f339a9004e755dcca,秦喜会（深圳）餐饮投资顾问有限公司,0.0072614209343891999,latest_raw_result_invalid_or_conflicting
+shenzhen,SZD-b9771b70efd4a11cc3d1,深圳市福田区老马家小吃店,0.0070236759915880001,latest_raw_result_invalid_or_conflicting
+new_york,NY-50067635,CAFFEINE UNDERGROUND,0.48986663848424661,unknown_jurisdiction
+new_york,NY-50119389,TERIYAKI ONE,0.45171524026896798,unknown_jurisdiction
+new_york,NY-50149829,LA ESQUINA,0.43009368331492059,unknown_jurisdiction
+new_york,NY-50006236,FRENCH LOUIE,0.42870644121054241,unknown_jurisdiction
+new_york,NY-50136322,PASTRAMI QUEEN,0.41874022433040431,unknown_jurisdiction
+new_york,NY-50091765,PASTRAMI QUEEN,0.40225007771509941,unknown_jurisdiction
+new_york,NY-41654607,BROOKLYN CRAB,0.39854025066100429,unknown_jurisdiction
+new_york,NY-50104228,SOUTH SLOPE RESTAURANT & BAR,0.39334671594886611,unknown_jurisdiction
+new_york,NY-50114299,SERENECO,0.37917596255406988,unknown_jurisdiction
+new_york,NY-50122006,CASA NINO'S PIZZA BAR,0.37383411885726198,unknown_jurisdiction
+new_york,NY-50166246,CREPE N TEA,0.34530299217855148,unknown_jurisdiction
+new_york,NY-50088887,WISE,0.33663576542906021,unknown_jurisdiction
+new_york,NY-50102761,CARDINAL CAFE,0.32082680304348338,unknown_jurisdiction
+new_york,NY-50138073,MADELINE'S,0.31648584072413349,unknown_jurisdiction
+new_york,NY-50075248,PLANTSHED,0.30708778929311292,unknown_jurisdiction
+new_york,NY-50045850,SONY CAFE,0.29586652662961621,unknown_jurisdiction
+new_york,NY-50059027,DEMO KITCHEN,0.29297546803582308,unknown_jurisdiction
+new_york,NY-50034302,WAFELS AND DINGES,0.28937052032609151,unknown_jurisdiction
+new_york,NY-50146175,PRET A MANGER,0.28282136135494129,unknown_jurisdiction
+new_york,NY-50045852,SONY CLUB,0.27676448373157742,unknown_jurisdiction
+new_york,NY-50045966,BIRCH COFFEE,0.26729047857830679,unknown_jurisdiction
+new_york,NY-50167927,LAUNDRY & LATTE,0.25852636628176789,unknown_jurisdiction

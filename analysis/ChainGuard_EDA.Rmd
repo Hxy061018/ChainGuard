@@ -1,0 +1,219 @@
+---
+title: "ChainGuard EDA"
+---
+
+## 1. Read and clean the data
+
+```{r}
+knitr::opts_knit$set(root.dir = normalizePath(".."))
+library(tidyverse)
+library(lubridate)
+```
+
+We use Shenzhen inspection notices and NYC Open Data from 2023–2025. We examine key-item findings over time in Shenzhen and whether problems return after improved reinspection results in New York.
+
+```{r shenzhen, message=FALSE}
+# Read Shenzhen restaurant candidate records and view the first 6 rows
+sz_before <- read_csv("data/01_fact_input/shenzhen_daily_events.csv.gz") %>%
+  filter(classification == "Catering-name candidate",
+         year(date) >= 2023, year(date) <= 2025) %>%
+  select(date, district, result_valid, key_items, general_items,
+         nonconforming_total, record_fingerprint)
+head(sz_before)
+
+# Remove records with missing values or inconsistent result counts
+sz <- sz_before %>% na.omit() %>%
+  filter(result_valid == TRUE, key_items >= 0, general_items >= 0,
+         nonconforming_total == key_items + general_items)
+```
+
+```{r new_york, message=FALSE}
+# Read New York initial cycle inspection records and view the first 6 rows
+ny_before <- read_csv("data/01_fact_input/fact_events.csv") %>%
+  filter(market == "New York",
+         inspection_type == "Cycle Inspection / Initial Inspection",
+         year(date) >= 2023, year(date) <= 2025) %>%
+  select(date, district, store_uid, score)
+head(ny_before)
+
+# Remove records with missing values or negative scores
+ny <- ny_before %>% 
+  na.omit() %>% 
+  filter(score >= 0)
+```
+
+```{r cleaning_counts}
+# Count records removed due to missing or invalid results
+data.frame(city = c("Shenzhen", "New York"),
+           excluded = c(nrow(sz_before) - nrow(sz), nrow(ny_before) - nrow(ny)))
+```
+
+```{r shenzhen_duplicates, message=FALSE}
+# Check records with the same fingerprint and count extra rows
+sz_duplicates <- sz %>% 
+  group_by(record_fingerprint) %>%
+  summarise(copies = n()) %>% 
+  filter(copies > 1)
+sz_duplicates %>% 
+  summarise(duplicate_groups = n(), extra_rows = sum(copies - 1))
+
+# Keep one row per fingerprint; use the mean as key_items
+sz <- sz %>% group_by(record_fingerprint, date, district) %>%
+  summarise(key_items = mean(key_items))
+```
+
+```{r new_york_duplicates, message=FALSE}
+# Check for duplicate initial inspections of the same restaurant on the same day
+ny %>% 
+  group_by(store_uid, date) %>% 
+  summarise(records = n()) %>% 
+  filter(records > 1)
+```
+
+```{r sample_counts}
+# Count the records after cleaning
+data.frame(city = c("Shenzhen", "New York"), records = c(nrow(sz), nrow(ny)))
+```
+
+For Shenzhen, we removed 179 records with missing or incomplete results and 8,989 duplicate records, leaving 149,566 source records. For New York, we kept 31,492 initial inspections, with no duplicates.
+
+## 2. Shenzhen: key-item findings over time
+
+For Shenzhen, we examine the percentage of cleaned records with at least one nonconforming key item (`key_items > 0`).
+
+```{r shenzhen_trend, message=FALSE, fig.width=8, fig.height=4}
+# Summarize yearly record counts and the percentage with key-item findings
+sz_yearly <- sz %>% mutate(inspection_year = year(date)) %>%
+  group_by(inspection_year) %>%
+  summarise(records = n(), key_records = sum(key_items > 0),
+            percent = round(100 * mean(key_items > 0), 2))
+sz_yearly
+
+# Group dates by month; point size shows the number of records
+sz_monthly <- sz %>% mutate(month = make_date(year(date), month(date), 1)) %>%
+  group_by(month) %>%
+  summarise(records = n(), percent = round(100 * mean(key_items > 0), 2))
+
+sz_monthly %>% ggplot(aes(x = month, y = percent)) +
+  geom_line(color = "#427590") + geom_point(aes(size = records), color = "#427590") +
+  labs(x = "Month", y = "Records with key-item findings (%)", size = "Records") +
+  theme_minimal()
+```
+
+The yearly percentages were 14.39% in 2023, 16.16% in 2024, and 11.10% in 2025. Monthly percentages ranged from 6.49% in December 2025 to 25.65% in July 2023. Months with higher percentages may deserve closer review, but the restaurants inspected can also change from month to month.
+
+## 3. Inspection sequences for tracking repeat problems
+
+We use the New York inspection sequences prepared by our team: an initial score >13, a reinspection score ≤13, and then the next initial inspection to see whether the score is >13 again.
+
+```{r chains, message=FALSE}
+# Read the inspection sequences and view the first 6 rows
+chains_before <- read_csv("data/01_fact_input/nyc_relapse_chains.csv") %>%
+  select(store_uid, district, initial_date, reinspection_date, next_initial_date,
+         initial_score, reinspection_score, next_initial_score, relapsed, followup_days)
+head(chains_before)
+
+# Check for missing values, the order of dates, and score consistency
+chains_complete <- chains_before %>% na.omit()
+chains <- chains_complete %>%
+  filter(initial_date < reinspection_date, reinspection_date < next_initial_date,
+         year(initial_date) >= 2023, year(next_initial_date) <= 2025,
+         initial_score > 13, reinspection_score >= 0, reinspection_score <= 13,
+         next_initial_score >= 0, relapsed == (next_initial_score > 13), followup_days > 0) %>%
+  mutate(district = if_else(district == "0", "Unknown borough", district),
+         score_group = if_else(initial_score >= 28, "28+", "14–27"))
+```
+
+```{r chain_checks, message=FALSE}
+# Check for duplicate sequences and summarize the three data checks
+chain_duplicates <- chains %>%
+  group_by(store_uid, initial_date, reinspection_date, next_initial_date) %>%
+  summarise(copies = n()) %>% filter(copies > 1)
+data.frame(missing = nrow(chains_before) - nrow(chains_complete),
+           inconsistent = nrow(chains_complete) - nrow(chains),
+           duplicate_chains = nrow(chain_duplicates))
+```
+
+```{r chain_summary, message=FALSE}
+# Count restaurants and complete sequences, and calculate the percentage above 13 again
+restaurants <- chains %>% group_by(store_uid) %>% summarise(chains = n())
+data.frame(restaurants = nrow(restaurants), chains = nrow(chains),
+           repeat_problems = sum(chains$relapsed),
+           repeat_percent = round(100 * mean(chains$relapsed), 2))
+```
+
+The counts of missing, inconsistent, and duplicate sequences are all 0. There are 2153 complete sequences from 2046 restaurants; 912 have a score >13 again, accounting for 42.36%.
+
+```{r tidy_scores, message=FALSE}
+# Reshape scores from the three stages into long format and compare mean scores
+score_long <- chains %>% select(initial_score, reinspection_score, next_initial_score) %>%
+  pivot_longer(cols = c(initial_score, reinspection_score, next_initial_score),
+               names_to = "stage", values_to = "score")
+score_long %>% group_by(stage) %>% summarise(records = n(), mean_score = mean(score))
+```
+
+## 4. Where were problems more likely to return?
+
+Compare the percentage above 13 again across boroughs using complete sequences. Exclude unknown boroughs from the ranking.
+
+```{r district, message=FALSE, fig.width=8, fig.height=4}
+district <- chains %>% filter(district != "Unknown borough") %>% group_by(district) %>%
+  summarise(chains = n(), repeats = sum(relapsed), percent = round(100 * mean(relapsed), 2))
+district %>% arrange(desc(percent))
+
+# Use a bar chart to compare boroughs
+district %>% ggplot(aes(x = percent, y = reorder(district, percent))) +
+  geom_col(fill = "#427590") +
+  labs(x = "Next initial score above 13 (%)", y = "Borough") + theme_minimal()
+```
+
+The percentage is 52.42% for Staten Island (124 sequences), 47.66% for Queens (491), and 38.56% for Manhattan (682). Staten Island and Queens have higher percentages and deserve further attention.
+
+## 5. Past scores and repeat problems
+
+Divide earlier initial scores into two groups, 14–27 and 28 or above, and compare the percentages above 13 again at the next initial inspection.
+
+```{r history, message=FALSE, fig.width=7, fig.height=4}
+history <- chains %>% group_by(score_group) %>%
+  summarise(chains = n(), repeats = sum(relapsed), percent = round(100 * mean(relapsed), 2))
+history
+
+# Use a bar chart to compare the percentages above 13 again in the two groups
+history %>% ggplot(aes(x = score_group, y = percent)) +
+  geom_col(fill = "#427590") +
+  labs(x = "Earlier initial score", y = "Next initial score above 13 (%)") + theme_minimal()
+```
+
+The percentage above 13 again is 48.06% for sequences with an earlier initial score of 28 or above, compared with 38.83% for the 14–27 group. Restaurants with higher past scores can be priorities for follow-up inspections.
+
+```{r distribution, fig.width=7, fig.height=4}
+# Check the mean, median, and maximum score at the next initial inspection
+summary(chains$next_initial_score)
+
+# Use a boxplot to examine the distribution and outliers
+chains %>% ggplot(aes(x = score_group, y = next_initial_score)) +
+  geom_boxplot(fill = "#427590", alpha = 0.5) +
+  labs(x = "Earlier initial score", y = "Next initial score") + theme_minimal()
+```
+
+The median score at the next initial inspection is 13, and the maximum is 135. High-score outliers are priorities for further review.
+
+## 6. Changes over time and conclusions
+
+Calculate the percentage above 13 again by the year of the next initial inspection. Point size represents the number of complete sequences.
+
+```{r annual, message=FALSE, fig.width=7, fig.height=4}
+annual <- chains %>% mutate(inspection_year = year(next_initial_date)) %>%
+  group_by(inspection_year) %>%
+  summarise(chains = n(), percent = round(100 * mean(relapsed), 2))
+annual
+
+# Use a line chart to show annual changes; point size represents the sample size
+annual %>% ggplot(aes(x = inspection_year, y = percent)) +
+  geom_line(color = "#427590") + geom_point(aes(size = chains), color = "#427590") +
+  scale_x_continuous(breaks = c(2023, 2024, 2025)) +
+  labs(x = "Year of next initial inspection", y = "Next initial score above 13 (%)", size = "Chains") +
+  theme_minimal()
+```
+
+The percentages for 2023, 2024, and 2025 are 38.46%, 44.40%, and 41.87%, based on 26, 455, and 1672 sequences, respectively.

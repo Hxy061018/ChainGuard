@@ -1,0 +1,34 @@
+{
+  "model_id": "CG_HOURS_PRED_1.0.0",
+  "status": "frozen",
+  "frozen_on": "2026-11-18",
+  "objective": "maximize_sum_original_predicted_risk",
+  "priority_field": "predicted_risk",
+  "default_total_hours": 36,
+  "onsite_hours": 2.5,
+  "travel_allowance_hours": 0.5,
+  "hours_per_task": 3,
+  "default_max_tasks": 12,
+  "geographic_minimum_enabled": false,
+  "tie_break": "predicted_risk descending, store_uid ascending",
+  "planning_unit": "one planning batch; historical replay uses one observed inspection date per batch",
+  "resource_parameters_measured": false,
+  "budget_scenario_min": 0,
+  "budget_scenario_max": 120,
+  "score_dates": {
+    "shenzhen": "2026-10-31",
+    "new_york": "2026-01-01"
+  },
+  "features_through": {
+    "shenzhen": "2026-10-24",
+    "new_york": "2025-12-25"
+  },
+  "targets": {
+    "shenzhen": "有效餐饮日常检查中关键不符合项大于0",
+    "new_york": "普通周期初检扣分大于13"
+  },
+  "upstream_model_ids": {
+    "shenzhen": "ChainGuard-shenzhen-temporal-v1",
+    "new_york": "ChainGuard-new_york-temporal-v1"
+  }
+}

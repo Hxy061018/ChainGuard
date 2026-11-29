@@ -1,0 +1,15 @@
+{
+  "created": "2026-11-14",
+  "seed": 20261114,
+  "source_application": "../ChainGuard_修改版",
+  "task": "Pre-inspection classification conditional on an observed inspection, separately by city",
+  "targets": {"Shenzhen": "valid inspection key_items > 0 in catering-name candidates", "New York": "cycle initial inspection score > 13"},
+  "inspection_availability_lag_days": 7,
+  "availability_statement": "Inspection-day availability proxy, not verified historical first publication. Original dates retained in sources.",
+  "split": {"Shenzhen": {"train_end": "2024-12-31", "validation_end": "2025-12-31", "test_end": "2026-10-30"}, "New York": {"train_end": "2024-06-30", "validation_end": "2024-12-31", "test_end": "2025-12-31"}},
+  "selection_metric": "validation average_precision; top-decile lift and calibration reported alongside",
+  "ensemble": "Convex blends of at most the three best validation models, weight grid 0.25",
+  "test_policy": "Test labels excluded from fitting, early stopping, calibration and selection. Freeze validation choice before test evaluation.",
+  "reporting": ["ROC_AUC", "average_precision", "PR_lift", "Brier", "precision_top_10_percent", "recall_top_10_percent", "lift_top_10_percent", "cold_vs_history", "monthly", "cluster_bootstrap"],
+  "source_changes": "Read-only input files. Features, models and predictions in a separate delivery directory."
+}

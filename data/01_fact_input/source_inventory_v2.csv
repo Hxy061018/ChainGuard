@@ -1,0 +1,10 @@
+city,layer,source,status,records,relationship,use
+Shenzhen,Inspection,Daily public checks,Loaded,705501,Source-specific name + address; duplicate-looking rows retained,Primary inspection evidence; activity candidates remain explicit
+Shenzhen,Grading,A-grade rosters and changes,Loaded / partly linked,23117,Exact normalized name + address; ambiguous source keys blocked,Separate grading cohort; matched histories shown in workbench
+Shenzhen,Sampling,Two complete sampling batches,Loaded / partly linked,20107,Sample ID; sampled operator matched separately from manufacturer,"All outcomes retained; linked product evidence, not inspection denominator"
+Shenzhen,Disposal,Risk control and disposal notices,Loaded / links audited,106,40 notices; sample IDs retained; name-only candidates require review,Source-backed case library; no invented complete chain
+Shenzhen,Environment,ERA5 daily weather,Loaded / date linked,1795,City reference grid + local date; prior 7/14 days,Retrospective context; not included in ranking
+Shenzhen,Identity,Licence collision review queue,Review pending,398,Source permit values only; official registry records acquired = 0,Identity review queue; not certified licence status
+New York,Inspection,DOHMH cycle inspections,Loaded,44184,CAMIS + date + inspection type; event ZIP restored from raw snapshot,"Scores, issue families and observed follow-up"
+New York,Consumer,311 ZIP × month context,Loaded / area linked,15856,ZIP + borough + completed month; missing ZIP retained in audit,Area background only; not included in ranking
+New York,Environment,ERA5 daily weather,Loaded / date linked,1795,"Same product, variables and lag windows as Shenzhen",Retrospective context; not included in ranking

@@ -1,0 +1,616 @@
+month,district,complaint_type,complaints
+2023-01-01,Bronx,Food Establishment,65
+2023-01-01,Bronx,Food Poisoning,25
+2023-01-01,Bronx,Rodent,491
+2023-01-01,Brooklyn,Food Establishment,224
+2023-01-01,Brooklyn,Food Poisoning,64
+2023-01-01,Brooklyn,Rodent,1147
+2023-01-01,Manhattan,Food Establishment,308
+2023-01-01,Manhattan,Food Poisoning,124
+2023-01-01,Manhattan,Rodent,806
+2023-01-01,Queens,Food Establishment,202
+2023-01-01,Queens,Food Poisoning,53
+2023-01-01,Queens,Rodent,497
+2023-01-01,Staten Island,Food Establishment,22
+2023-01-01,Staten Island,Food Poisoning,12
+2023-01-01,Staten Island,Rodent,107
+2023-01-01,Unknown borough,Rodent,2
+2023-02-01,Bronx,Food Establishment,73
+2023-02-01,Bronx,Food Poisoning,23
+2023-02-01,Bronx,Rodent,409
+2023-02-01,Brooklyn,Food Establishment,164
+2023-02-01,Brooklyn,Food Poisoning,64
+2023-02-01,Brooklyn,Rodent,1056
+2023-02-01,Manhattan,Food Establishment,289
+2023-02-01,Manhattan,Food Poisoning,115
+2023-02-01,Manhattan,Rodent,774
+2023-02-01,Queens,Food Establishment,208
+2023-02-01,Queens,Food Poisoning,73
+2023-02-01,Queens,Rodent,488
+2023-02-01,Staten Island,Food Establishment,24
+2023-02-01,Staten Island,Food Poisoning,7
+2023-02-01,Staten Island,Rodent,57
+2023-02-01,Unknown borough,Food Establishment,16
+2023-02-01,Unknown borough,Food Poisoning,6
+2023-03-01,Bronx,Food Establishment,67
+2023-03-01,Bronx,Food Poisoning,20
+2023-03-01,Bronx,Rodent,454
+2023-03-01,Brooklyn,Food Establishment,240
+2023-03-01,Brooklyn,Food Poisoning,56
+2023-03-01,Brooklyn,Rodent,1218
+2023-03-01,Manhattan,Food Establishment,349
+2023-03-01,Manhattan,Food Poisoning,107
+2023-03-01,Manhattan,Rodent,847
+2023-03-01,Queens,Food Establishment,233
+2023-03-01,Queens,Food Poisoning,61
+2023-03-01,Queens,Rodent,531
+2023-03-01,Staten Island,Food Establishment,12
+2023-03-01,Staten Island,Food Poisoning,10
+2023-03-01,Staten Island,Rodent,58
+2023-03-01,Unknown borough,Food Establishment,5
+2023-03-01,Unknown borough,Food Poisoning,2
+2023-03-01,Unknown borough,Rodent,1
+2023-04-01,Bronx,Food Establishment,86
+2023-04-01,Bronx,Food Poisoning,19
+2023-04-01,Bronx,Rodent,483
+2023-04-01,Brooklyn,Food Establishment,235
+2023-04-01,Brooklyn,Food Poisoning,65
+2023-04-01,Brooklyn,Rodent,1443
+2023-04-01,Manhattan,Food Establishment,357
+2023-04-01,Manhattan,Food Poisoning,93
+2023-04-01,Manhattan,Rodent,930
+2023-04-01,Queens,Food Establishment,189
+2023-04-01,Queens,Food Poisoning,46
+2023-04-01,Queens,Rodent,662
+2023-04-01,Staten Island,Food Establishment,18
+2023-04-01,Staten Island,Food Poisoning,3
+2023-04-01,Staten Island,Rodent,92
+2023-04-01,Unknown borough,Food Establishment,11
+2023-04-01,Unknown borough,Food Poisoning,2
+2023-05-01,Bronx,Food Establishment,98
+2023-05-01,Bronx,Food Poisoning,25
+2023-05-01,Bronx,Rodent,475
+2023-05-01,Brooklyn,Food Establishment,305
+2023-05-01,Brooklyn,Food Poisoning,50
+2023-05-01,Brooklyn,Rodent,1485
+2023-05-01,Manhattan,Food Establishment,327
+2023-05-01,Manhattan,Food Poisoning,93
+2023-05-01,Manhattan,Rodent,992
+2023-05-01,Queens,Food Establishment,208
+2023-05-01,Queens,Food Poisoning,61
+2023-05-01,Queens,Rodent,688
+2023-05-01,Staten Island,Food Establishment,48
+2023-05-01,Staten Island,Food Poisoning,9
+2023-05-01,Staten Island,Rodent,155
+2023-05-01,Unknown borough,Food Establishment,11
+2023-05-01,Unknown borough,Food Poisoning,2
+2023-06-01,Bronx,Food Establishment,67
+2023-06-01,Bronx,Food Poisoning,23
+2023-06-01,Bronx,Rodent,543
+2023-06-01,Brooklyn,Food Establishment,296
+2023-06-01,Brooklyn,Food Poisoning,34
+2023-06-01,Brooklyn,Rodent,1504
+2023-06-01,Manhattan,Food Establishment,326
+2023-06-01,Manhattan,Food Poisoning,86
+2023-06-01,Manhattan,Rodent,892
+2023-06-01,Queens,Food Establishment,257
+2023-06-01,Queens,Food Poisoning,48
+2023-06-01,Queens,Rodent,712
+2023-06-01,Staten Island,Food Establishment,29
+2023-06-01,Staten Island,Food Poisoning,3
+2023-06-01,Staten Island,Rodent,140
+2023-06-01,Unknown borough,Food Establishment,15
+2023-06-01,Unknown borough,Food Poisoning,2
+2023-07-01,Bronx,Food Establishment,113
+2023-07-01,Bronx,Food Poisoning,11
+2023-07-01,Bronx,Rodent,661
+2023-07-01,Brooklyn,Food Establishment,291
+2023-07-01,Brooklyn,Food Poisoning,87
+2023-07-01,Brooklyn,Rodent,1597
+2023-07-01,Manhattan,Food Establishment,384
+2023-07-01,Manhattan,Food Poisoning,101
+2023-07-01,Manhattan,Rodent,1057
+2023-07-01,Queens,Food Establishment,246
+2023-07-01,Queens,Food Poisoning,66
+2023-07-01,Queens,Rodent,829
+2023-07-01,Staten Island,Food Establishment,35
+2023-07-01,Staten Island,Food Poisoning,11
+2023-07-01,Staten Island,Rodent,187
+2023-07-01,Unknown borough,Food Establishment,17
+2023-07-01,Unknown borough,Food Poisoning,3
+2023-08-01,Bronx,Food Establishment,122
+2023-08-01,Bronx,Food Poisoning,32
+2023-08-01,Bronx,Rodent,694
+2023-08-01,Brooklyn,Food Establishment,303
+2023-08-01,Brooklyn,Food Poisoning,83
+2023-08-01,Brooklyn,Rodent,1701
+2023-08-01,Manhattan,Food Establishment,405
+2023-08-01,Manhattan,Food Poisoning,90
+2023-08-01,Manhattan,Rodent,1209
+2023-08-01,Queens,Food Establishment,292
+2023-08-01,Queens,Food Poisoning,76
+2023-08-01,Queens,Rodent,776
+2023-08-01,Staten Island,Food Establishment,29
+2023-08-01,Staten Island,Food Poisoning,5
+2023-08-01,Staten Island,Rodent,178
+2023-08-01,Unknown borough,Food Establishment,23
+2023-08-01,Unknown borough,Food Poisoning,4
+2023-08-01,Unknown borough,Rodent,1
+2023-09-01,Bronx,Food Establishment,89
+2023-09-01,Bronx,Food Poisoning,26
+2023-09-01,Bronx,Rodent,600
+2023-09-01,Brooklyn,Food Establishment,285
+2023-09-01,Brooklyn,Food Poisoning,59
+2023-09-01,Brooklyn,Rodent,1433
+2023-09-01,Manhattan,Food Establishment,409
+2023-09-01,Manhattan,Food Poisoning,78
+2023-09-01,Manhattan,Rodent,1140
+2023-09-01,Queens,Food Establishment,232
+2023-09-01,Queens,Food Poisoning,48
+2023-09-01,Queens,Rodent,711
+2023-09-01,Staten Island,Food Establishment,45
+2023-09-01,Staten Island,Food Poisoning,6
+2023-09-01,Staten Island,Rodent,125
+2023-09-01,Unknown borough,Food Establishment,10
+2023-09-01,Unknown borough,Food Poisoning,7
+2023-10-01,Bronx,Food Establishment,88
+2023-10-01,Bronx,Food Poisoning,18
+2023-10-01,Bronx,Rodent,570
+2023-10-01,Brooklyn,Food Establishment,211
+2023-10-01,Brooklyn,Food Poisoning,41
+2023-10-01,Brooklyn,Rodent,1249
+2023-10-01,Manhattan,Food Establishment,348
+2023-10-01,Manhattan,Food Poisoning,87
+2023-10-01,Manhattan,Rodent,952
+2023-10-01,Queens,Food Establishment,229
+2023-10-01,Queens,Food Poisoning,64
+2023-10-01,Queens,Rodent,588
+2023-10-01,Staten Island,Food Establishment,40
+2023-10-01,Staten Island,Food Poisoning,9
+2023-10-01,Staten Island,Rodent,100
+2023-10-01,Unknown borough,Food Establishment,8
+2023-10-01,Unknown borough,Food Poisoning,2
+2023-10-01,Unknown borough,Rodent,2
+2023-11-01,Bronx,Food Establishment,69
+2023-11-01,Bronx,Food Poisoning,20
+2023-11-01,Bronx,Rodent,415
+2023-11-01,Brooklyn,Food Establishment,243
+2023-11-01,Brooklyn,Food Poisoning,49
+2023-11-01,Brooklyn,Rodent,1004
+2023-11-01,Manhattan,Food Establishment,278
+2023-11-01,Manhattan,Food Poisoning,91
+2023-11-01,Manhattan,Rodent,795
+2023-11-01,Queens,Food Establishment,204
+2023-11-01,Queens,Food Poisoning,40
+2023-11-01,Queens,Rodent,431
+2023-11-01,Staten Island,Food Establishment,17
+2023-11-01,Staten Island,Food Poisoning,9
+2023-11-01,Staten Island,Rodent,44
+2023-11-01,Unknown borough,Food Establishment,10
+2023-11-01,Unknown borough,Food Poisoning,1
+2023-12-01,Bronx,Food Establishment,47
+2023-12-01,Bronx,Food Poisoning,21
+2023-12-01,Bronx,Rodent,409
+2023-12-01,Brooklyn,Food Establishment,246
+2023-12-01,Brooklyn,Food Poisoning,71
+2023-12-01,Brooklyn,Rodent,925
+2023-12-01,Manhattan,Food Establishment,286
+2023-12-01,Manhattan,Food Poisoning,101
+2023-12-01,Manhattan,Rodent,814
+2023-12-01,Queens,Food Establishment,182
+2023-12-01,Queens,Food Poisoning,54
+2023-12-01,Queens,Rodent,358
+2023-12-01,Staten Island,Food Establishment,31
+2023-12-01,Staten Island,Food Poisoning,13
+2023-12-01,Staten Island,Rodent,54
+2023-12-01,Unknown borough,Food Establishment,7
+2023-12-01,Unknown borough,Food Poisoning,3
+2024-01-01,Bronx,Food Establishment,72
+2024-01-01,Bronx,Food Poisoning,22
+2024-01-01,Bronx,Rodent,475
+2024-01-01,Brooklyn,Food Establishment,226
+2024-01-01,Brooklyn,Food Poisoning,82
+2024-01-01,Brooklyn,Rodent,1095
+2024-01-01,Manhattan,Food Establishment,330
+2024-01-01,Manhattan,Food Poisoning,124
+2024-01-01,Manhattan,Rodent,791
+2024-01-01,Queens,Food Establishment,207
+2024-01-01,Queens,Food Poisoning,60
+2024-01-01,Queens,Rodent,447
+2024-01-01,Staten Island,Food Establishment,36
+2024-01-01,Staten Island,Food Poisoning,11
+2024-01-01,Staten Island,Rodent,61
+2024-01-01,Unknown borough,Food Establishment,11
+2024-01-01,Unknown borough,Food Poisoning,1
+2024-01-01,Unknown borough,Rodent,1
+2024-02-01,Bronx,Food Establishment,79
+2024-02-01,Bronx,Food Poisoning,24
+2024-02-01,Bronx,Rodent,422
+2024-02-01,Brooklyn,Food Establishment,249
+2024-02-01,Brooklyn,Food Poisoning,56
+2024-02-01,Brooklyn,Rodent,1189
+2024-02-01,Manhattan,Food Establishment,260
+2024-02-01,Manhattan,Food Poisoning,102
+2024-02-01,Manhattan,Rodent,669
+2024-02-01,Queens,Food Establishment,174
+2024-02-01,Queens,Food Poisoning,45
+2024-02-01,Queens,Rodent,521
+2024-02-01,Staten Island,Food Establishment,22
+2024-02-01,Staten Island,Food Poisoning,6
+2024-02-01,Staten Island,Rodent,65
+2024-02-01,Unknown borough,Food Establishment,12
+2024-02-01,Unknown borough,Food Poisoning,4
+2024-03-01,Bronx,Food Establishment,72
+2024-03-01,Bronx,Food Poisoning,21
+2024-03-01,Bronx,Rodent,468
+2024-03-01,Brooklyn,Food Establishment,250
+2024-03-01,Brooklyn,Food Poisoning,70
+2024-03-01,Brooklyn,Rodent,1137
+2024-03-01,Manhattan,Food Establishment,379
+2024-03-01,Manhattan,Food Poisoning,118
+2024-03-01,Manhattan,Rodent,668
+2024-03-01,Queens,Food Establishment,214
+2024-03-01,Queens,Food Poisoning,41
+2024-03-01,Queens,Rodent,527
+2024-03-01,Staten Island,Food Establishment,32
+2024-03-01,Staten Island,Food Poisoning,6
+2024-03-01,Staten Island,Rodent,93
+2024-03-01,Unknown borough,Food Establishment,8
+2024-03-01,Unknown borough,Food Poisoning,4
+2024-04-01,Bronx,Food Establishment,76
+2024-04-01,Bronx,Food Poisoning,16
+2024-04-01,Bronx,Rodent,513
+2024-04-01,Brooklyn,Food Establishment,260
+2024-04-01,Brooklyn,Food Poisoning,67
+2024-04-01,Brooklyn,Rodent,1342
+2024-04-01,Manhattan,Food Establishment,396
+2024-04-01,Manhattan,Food Poisoning,123
+2024-04-01,Manhattan,Rodent,908
+2024-04-01,Queens,Food Establishment,220
+2024-04-01,Queens,Food Poisoning,61
+2024-04-01,Queens,Rodent,606
+2024-04-01,Staten Island,Food Establishment,21
+2024-04-01,Staten Island,Food Poisoning,6
+2024-04-01,Staten Island,Rodent,97
+2024-04-01,Unknown borough,Food Establishment,17
+2024-04-01,Unknown borough,Food Poisoning,1
+2024-05-01,Bronx,Food Establishment,110
+2024-05-01,Bronx,Food Poisoning,37
+2024-05-01,Bronx,Rodent,621
+2024-05-01,Brooklyn,Food Establishment,348
+2024-05-01,Brooklyn,Food Poisoning,67
+2024-05-01,Brooklyn,Rodent,1658
+2024-05-01,Manhattan,Food Establishment,461
+2024-05-01,Manhattan,Food Poisoning,102
+2024-05-01,Manhattan,Rodent,1064
+2024-05-01,Queens,Food Establishment,254
+2024-05-01,Queens,Food Poisoning,56
+2024-05-01,Queens,Rodent,715
+2024-05-01,Staten Island,Food Establishment,24
+2024-05-01,Staten Island,Food Poisoning,15
+2024-05-01,Staten Island,Rodent,134
+2024-05-01,Unknown borough,Food Establishment,14
+2024-05-01,Unknown borough,Food Poisoning,6
+2024-06-01,Bronx,Food Establishment,104
+2024-06-01,Bronx,Food Poisoning,28
+2024-06-01,Bronx,Rodent,558
+2024-06-01,Brooklyn,Food Establishment,401
+2024-06-01,Brooklyn,Food Poisoning,57
+2024-06-01,Brooklyn,Rodent,1473
+2024-06-01,Manhattan,Food Establishment,401
+2024-06-01,Manhattan,Food Poisoning,68
+2024-06-01,Manhattan,Rodent,953
+2024-06-01,Queens,Food Establishment,283
+2024-06-01,Queens,Food Poisoning,52
+2024-06-01,Queens,Rodent,781
+2024-06-01,Staten Island,Food Establishment,29
+2024-06-01,Staten Island,Food Poisoning,10
+2024-06-01,Staten Island,Rodent,161
+2024-06-01,Unknown borough,Food Establishment,14
+2024-06-01,Unknown borough,Food Poisoning,1
+2024-07-01,Bronx,Food Establishment,106
+2024-07-01,Bronx,Food Poisoning,27
+2024-07-01,Bronx,Rodent,572
+2024-07-01,Brooklyn,Food Establishment,302
+2024-07-01,Brooklyn,Food Poisoning,69
+2024-07-01,Brooklyn,Rodent,1587
+2024-07-01,Manhattan,Food Establishment,477
+2024-07-01,Manhattan,Food Poisoning,110
+2024-07-01,Manhattan,Rodent,1059
+2024-07-01,Queens,Food Establishment,260
+2024-07-01,Queens,Food Poisoning,69
+2024-07-01,Queens,Rodent,826
+2024-07-01,Staten Island,Food Establishment,33
+2024-07-01,Staten Island,Food Poisoning,6
+2024-07-01,Staten Island,Rodent,160
+2024-07-01,Unknown borough,Food Establishment,9
+2024-07-01,Unknown borough,Food Poisoning,5
+2024-08-01,Bronx,Food Establishment,90
+2024-08-01,Bronx,Food Poisoning,21
+2024-08-01,Bronx,Rodent,529
+2024-08-01,Brooklyn,Food Establishment,352
+2024-08-01,Brooklyn,Food Poisoning,62
+2024-08-01,Brooklyn,Rodent,1459
+2024-08-01,Manhattan,Food Establishment,534
+2024-08-01,Manhattan,Food Poisoning,86
+2024-08-01,Manhattan,Rodent,982
+2024-08-01,Queens,Food Establishment,280
+2024-08-01,Queens,Food Poisoning,58
+2024-08-01,Queens,Rodent,854
+2024-08-01,Staten Island,Food Establishment,40
+2024-08-01,Staten Island,Food Poisoning,4
+2024-08-01,Staten Island,Rodent,161
+2024-08-01,Unknown borough,Food Establishment,15
+2024-08-01,Unknown borough,Food Poisoning,2
+2024-09-01,Bronx,Food Establishment,86
+2024-09-01,Bronx,Food Poisoning,27
+2024-09-01,Bronx,Rodent,570
+2024-09-01,Brooklyn,Food Establishment,361
+2024-09-01,Brooklyn,Food Poisoning,55
+2024-09-01,Brooklyn,Rodent,1482
+2024-09-01,Manhattan,Food Establishment,401
+2024-09-01,Manhattan,Food Poisoning,78
+2024-09-01,Manhattan,Rodent,907
+2024-09-01,Queens,Food Establishment,225
+2024-09-01,Queens,Food Poisoning,41
+2024-09-01,Queens,Rodent,738
+2024-09-01,Staten Island,Food Establishment,42
+2024-09-01,Staten Island,Food Poisoning,10
+2024-09-01,Staten Island,Rodent,137
+2024-09-01,Unknown borough,Food Establishment,6
+2024-09-01,Unknown borough,Food Poisoning,2
+2024-10-01,Bronx,Food Establishment,102
+2024-10-01,Bronx,Food Poisoning,16
+2024-10-01,Bronx,Rodent,509
+2024-10-01,Brooklyn,Food Establishment,322
+2024-10-01,Brooklyn,Food Poisoning,75
+2024-10-01,Brooklyn,Rodent,1139
+2024-10-01,Manhattan,Food Establishment,390
+2024-10-01,Manhattan,Food Poisoning,105
+2024-10-01,Manhattan,Rodent,910
+2024-10-01,Queens,Food Establishment,215
+2024-10-01,Queens,Food Poisoning,65
+2024-10-01,Queens,Rodent,569
+2024-10-01,Staten Island,Food Establishment,48
+2024-10-01,Staten Island,Food Poisoning,7
+2024-10-01,Staten Island,Rodent,86
+2024-10-01,Unknown borough,Food Establishment,13
+2024-10-01,Unknown borough,Food Poisoning,5
+2024-11-01,Bronx,Food Establishment,99
+2024-11-01,Bronx,Food Poisoning,29
+2024-11-01,Bronx,Rodent,383
+2024-11-01,Brooklyn,Food Establishment,267
+2024-11-01,Brooklyn,Food Poisoning,62
+2024-11-01,Brooklyn,Rodent,884
+2024-11-01,Manhattan,Food Establishment,346
+2024-11-01,Manhattan,Food Poisoning,110
+2024-11-01,Manhattan,Rodent,702
+2024-11-01,Queens,Food Establishment,180
+2024-11-01,Queens,Food Poisoning,72
+2024-11-01,Queens,Rodent,389
+2024-11-01,Staten Island,Food Establishment,31
+2024-11-01,Staten Island,Food Poisoning,7
+2024-11-01,Staten Island,Rodent,49
+2024-11-01,Unknown borough,Food Establishment,15
+2024-11-01,Unknown borough,Food Poisoning,6
+2024-12-01,Bronx,Food Establishment,78
+2024-12-01,Bronx,Food Poisoning,34
+2024-12-01,Bronx,Rodent,343
+2024-12-01,Brooklyn,Food Establishment,234
+2024-12-01,Brooklyn,Food Poisoning,84
+2024-12-01,Brooklyn,Rodent,654
+2024-12-01,Manhattan,Food Establishment,316
+2024-12-01,Manhattan,Food Poisoning,172
+2024-12-01,Manhattan,Rodent,590
+2024-12-01,Queens,Food Establishment,191
+2024-12-01,Queens,Food Poisoning,67
+2024-12-01,Queens,Rodent,240
+2024-12-01,Staten Island,Food Establishment,19
+2024-12-01,Staten Island,Food Poisoning,6
+2024-12-01,Staten Island,Rodent,43
+2024-12-01,Unknown borough,Food Establishment,17
+2024-12-01,Unknown borough,Food Poisoning,7
+2025-01-01,Bronx,Food Establishment,86
+2025-01-01,Bronx,Food Poisoning,23
+2025-01-01,Bronx,Rodent,351
+2025-01-01,Brooklyn,Food Establishment,275
+2025-01-01,Brooklyn,Food Poisoning,79
+2025-01-01,Brooklyn,Rodent,706
+2025-01-01,Manhattan,Food Establishment,306
+2025-01-01,Manhattan,Food Poisoning,116
+2025-01-01,Manhattan,Rodent,748
+2025-01-01,Queens,Food Establishment,203
+2025-01-01,Queens,Food Poisoning,41
+2025-01-01,Queens,Rodent,315
+2025-01-01,Staten Island,Food Establishment,32
+2025-01-01,Staten Island,Food Poisoning,9
+2025-01-01,Staten Island,Rodent,60
+2025-01-01,Unknown borough,Food Establishment,11
+2025-01-01,Unknown borough,Food Poisoning,2
+2025-02-01,Bronx,Food Establishment,72
+2025-02-01,Bronx,Food Poisoning,21
+2025-02-01,Bronx,Rodent,365
+2025-02-01,Brooklyn,Food Establishment,270
+2025-02-01,Brooklyn,Food Poisoning,58
+2025-02-01,Brooklyn,Rodent,691
+2025-02-01,Manhattan,Food Establishment,277
+2025-02-01,Manhattan,Food Poisoning,112
+2025-02-01,Manhattan,Rodent,626
+2025-02-01,Queens,Food Establishment,211
+2025-02-01,Queens,Food Poisoning,54
+2025-02-01,Queens,Rodent,340
+2025-02-01,Staten Island,Food Establishment,30
+2025-02-01,Staten Island,Food Poisoning,7
+2025-02-01,Staten Island,Rodent,55
+2025-02-01,Unknown borough,Food Establishment,21
+2025-02-01,Unknown borough,Food Poisoning,4
+2025-03-01,Bronx,Food Establishment,82
+2025-03-01,Bronx,Food Poisoning,19
+2025-03-01,Bronx,Rodent,458
+2025-03-01,Brooklyn,Food Establishment,329
+2025-03-01,Brooklyn,Food Poisoning,64
+2025-03-01,Brooklyn,Rodent,1003
+2025-03-01,Manhattan,Food Establishment,448
+2025-03-01,Manhattan,Food Poisoning,117
+2025-03-01,Manhattan,Rodent,832
+2025-03-01,Queens,Food Establishment,216
+2025-03-01,Queens,Food Poisoning,57
+2025-03-01,Queens,Rodent,520
+2025-03-01,Staten Island,Food Establishment,18
+2025-03-01,Staten Island,Food Poisoning,8
+2025-03-01,Staten Island,Rodent,83
+2025-03-01,Unknown borough,Food Establishment,14
+2025-03-01,Unknown borough,Food Poisoning,5
+2025-04-01,Bronx,Food Establishment,95
+2025-04-01,Bronx,Food Poisoning,30
+2025-04-01,Bronx,Rodent,423
+2025-04-01,Brooklyn,Food Establishment,325
+2025-04-01,Brooklyn,Food Poisoning,68
+2025-04-01,Brooklyn,Rodent,1069
+2025-04-01,Manhattan,Food Establishment,377
+2025-04-01,Manhattan,Food Poisoning,104
+2025-04-01,Manhattan,Rodent,805
+2025-04-01,Queens,Food Establishment,219
+2025-04-01,Queens,Food Poisoning,64
+2025-04-01,Queens,Rodent,510
+2025-04-01,Staten Island,Food Establishment,31
+2025-04-01,Staten Island,Food Poisoning,9
+2025-04-01,Staten Island,Rodent,96
+2025-04-01,Unknown borough,Food Establishment,15
+2025-04-01,Unknown borough,Food Poisoning,9
+2025-05-01,Bronx,Food Establishment,95
+2025-05-01,Bronx,Food Poisoning,28
+2025-05-01,Bronx,Rodent,512
+2025-05-01,Brooklyn,Food Establishment,323
+2025-05-01,Brooklyn,Food Poisoning,63
+2025-05-01,Brooklyn,Rodent,1248
+2025-05-01,Manhattan,Food Establishment,353
+2025-05-01,Manhattan,Food Poisoning,100
+2025-05-01,Manhattan,Rodent,884
+2025-05-01,Queens,Food Establishment,207
+2025-05-01,Queens,Food Poisoning,55
+2025-05-01,Queens,Rodent,561
+2025-05-01,Staten Island,Food Establishment,45
+2025-05-01,Staten Island,Food Poisoning,5
+2025-05-01,Staten Island,Rodent,127
+2025-05-01,Unknown borough,Food Establishment,17
+2025-05-01,Unknown borough,Food Poisoning,5
+2025-06-01,Bronx,Food Establishment,99
+2025-06-01,Bronx,Food Poisoning,27
+2025-06-01,Bronx,Rodent,591
+2025-06-01,Brooklyn,Food Establishment,351
+2025-06-01,Brooklyn,Food Poisoning,59
+2025-06-01,Brooklyn,Rodent,1251
+2025-06-01,Manhattan,Food Establishment,377
+2025-06-01,Manhattan,Food Poisoning,91
+2025-06-01,Manhattan,Rodent,997
+2025-06-01,Queens,Food Establishment,269
+2025-06-01,Queens,Food Poisoning,42
+2025-06-01,Queens,Rodent,686
+2025-06-01,Staten Island,Food Establishment,34
+2025-06-01,Staten Island,Food Poisoning,6
+2025-06-01,Staten Island,Rodent,169
+2025-06-01,Unknown borough,Food Establishment,15
+2025-06-01,Unknown borough,Food Poisoning,4
+2025-07-01,Bronx,Food Establishment,143
+2025-07-01,Bronx,Food Poisoning,28
+2025-07-01,Bronx,Rodent,613
+2025-07-01,Brooklyn,Food Establishment,372
+2025-07-01,Brooklyn,Food Poisoning,75
+2025-07-01,Brooklyn,Rodent,1254
+2025-07-01,Manhattan,Food Establishment,402
+2025-07-01,Manhattan,Food Poisoning,92
+2025-07-01,Manhattan,Rodent,967
+2025-07-01,Queens,Food Establishment,253
+2025-07-01,Queens,Food Poisoning,70
+2025-07-01,Queens,Rodent,643
+2025-07-01,Staten Island,Food Establishment,59
+2025-07-01,Staten Island,Food Poisoning,10
+2025-07-01,Staten Island,Rodent,158
+2025-07-01,Unknown borough,Food Establishment,3
+2025-07-01,Unknown borough,Food Poisoning,1
+2025-08-01,Bronx,Food Establishment,98
+2025-08-01,Bronx,Food Poisoning,26
+2025-08-01,Bronx,Rodent,620
+2025-08-01,Brooklyn,Food Establishment,372
+2025-08-01,Brooklyn,Food Poisoning,57
+2025-08-01,Brooklyn,Rodent,1121
+2025-08-01,Manhattan,Food Establishment,400
+2025-08-01,Manhattan,Food Poisoning,103
+2025-08-01,Manhattan,Rodent,884
+2025-08-01,Queens,Food Establishment,315
+2025-08-01,Queens,Food Poisoning,53
+2025-08-01,Queens,Rodent,637
+2025-08-01,Staten Island,Food Establishment,41
+2025-08-01,Staten Island,Food Poisoning,7
+2025-08-01,Staten Island,Rodent,126
+2025-08-01,Unknown borough,Food Establishment,12
+2025-08-01,Unknown borough,Food Poisoning,2
+2025-09-01,Bronx,Food Establishment,110
+2025-09-01,Bronx,Food Poisoning,21
+2025-09-01,Bronx,Rodent,412
+2025-09-01,Brooklyn,Food Establishment,355
+2025-09-01,Brooklyn,Food Poisoning,64
+2025-09-01,Brooklyn,Rodent,1058
+2025-09-01,Manhattan,Food Establishment,426
+2025-09-01,Manhattan,Food Poisoning,100
+2025-09-01,Manhattan,Rodent,747
+2025-09-01,Queens,Food Establishment,233
+2025-09-01,Queens,Food Poisoning,59
+2025-09-01,Queens,Rodent,470
+2025-09-01,Staten Island,Food Establishment,38
+2025-09-01,Staten Island,Food Poisoning,4
+2025-09-01,Staten Island,Rodent,98
+2025-09-01,Unknown borough,Food Establishment,6
+2025-09-01,Unknown borough,Food Poisoning,1
+2025-10-01,Bronx,Food Establishment,127
+2025-10-01,Bronx,Food Poisoning,22
+2025-10-01,Bronx,Rodent,291
+2025-10-01,Brooklyn,Food Establishment,313
+2025-10-01,Brooklyn,Food Poisoning,54
+2025-10-01,Brooklyn,Rodent,765
+2025-10-01,Manhattan,Food Establishment,397
+2025-10-01,Manhattan,Food Poisoning,80
+2025-10-01,Manhattan,Rodent,492
+2025-10-01,Queens,Food Establishment,248
+2025-10-01,Queens,Food Poisoning,47
+2025-10-01,Queens,Rodent,307
+2025-10-01,Staten Island,Food Establishment,33
+2025-10-01,Staten Island,Food Poisoning,9
+2025-10-01,Staten Island,Rodent,80
+2025-10-01,Unknown borough,Food Establishment,6
+2025-10-01,Unknown borough,Food Poisoning,1
+2025-11-01,Bronx,Food Establishment,88
+2025-11-01,Bronx,Food Poisoning,12
+2025-11-01,Bronx,Rodent,257
+2025-11-01,Brooklyn,Food Establishment,275
+2025-11-01,Brooklyn,Food Poisoning,62
+2025-11-01,Brooklyn,Rodent,474
+2025-11-01,Manhattan,Food Establishment,372
+2025-11-01,Manhattan,Food Poisoning,86
+2025-11-01,Manhattan,Rodent,357
+2025-11-01,Queens,Food Establishment,249
+2025-11-01,Queens,Food Poisoning,45
+2025-11-01,Queens,Rodent,225
+2025-11-01,Staten Island,Food Establishment,42
+2025-11-01,Staten Island,Food Poisoning,3
+2025-11-01,Staten Island,Rodent,41
+2025-11-01,Unknown borough,Food Establishment,7
+2025-11-01,Unknown borough,Food Poisoning,1
+2025-12-01,Bronx,Food Establishment,86
+2025-12-01,Bronx,Food Poisoning,28
+2025-12-01,Bronx,Rodent,212
+2025-12-01,Brooklyn,Food Establishment,276
+2025-12-01,Brooklyn,Food Poisoning,59
+2025-12-01,Brooklyn,Rodent,405
+2025-12-01,Manhattan,Food Establishment,395
+2025-12-01,Manhattan,Food Poisoning,112
+2025-12-01,Manhattan,Rodent,292
+2025-12-01,Queens,Food Establishment,189
+2025-12-01,Queens,Food Poisoning,49
+2025-12-01,Queens,Rodent,187
+2025-12-01,Staten Island,Food Establishment,41
+2025-12-01,Staten Island,Food Poisoning,8
+2025-12-01,Staten Island,Rodent,37
+2025-12-01,Unknown borough,Food Establishment,4
+2025-12-01,Unknown borough,Food Poisoning,1

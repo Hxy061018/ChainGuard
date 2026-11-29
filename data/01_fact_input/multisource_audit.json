@@ -1,0 +1,39 @@
+{
+  "version": "2.0",
+  "built_at": "2026-11-03 01:18:33.380213",
+  "weather_rows": 3590,
+  "weather_days_per_city": {
+    "New York": 1795,
+    "Shenzhen": 1795
+  },
+  "weather_last_complete": {
+    "New York": "2026-10-26",
+    "Shenzhen": "2026-10-27"
+  },
+  "weather_date_min": "2021-12-01",
+  "weather_date_max": "2026-10-30",
+  "weather_missing": 7,
+  "complaint_zip_cells": 15856,
+  "complaint_requests": 158767,
+  "complaint_missing_zip_requests": 642,
+  "complaint_reconciliation_max_abs": 0,
+  "nyc_ambiguous_event_zip": 0,
+  "sampling_rows": 20107,
+  "sampling_adverse": 176,
+  "sampling_exact_link_rows": 14883,
+  "sampling_linked_identities": 4243,
+  "sampling_catering_link_rows": 4572,
+  "grade_identities": 5135,
+  "grade_exact_link_identities": 1396,
+  "disposal_notices": 40,
+  "disposal_sections": 106,
+  "disposal_manufacturer_sections": 17,
+  "disposal_sample_id_matches": 0,
+  "disposal_strong_link_sections": 0,
+  "license_collision_values": 199,
+  "license_review_rows": 398,
+  "registry_verified_records": 0,
+  "identity_rule": "Unicode NFKC; whitespace removed; leading Guangdong/Shenzhen address prefix removed; exact unique name+address only. Name-only candidates never auto-linked. Not a verified legal registry.",
+  "temporal_scope": "ERA5 retrospective context; prior 7/14 local days exclude inspection day. 311 uses completed months. Supplementary sources do not enter priority scores.",
+  "sample_scope": "Two complete 2025 sampling batches, all outcomes; first two official disposal listing pages, a bounded convenience sample, not citywide prevalence."
+}

@@ -1,0 +1,461 @@
+case_id,operator_name,operator_role,product,sample_ids,decision_ids,notice_type,publication_date,source_url,source_file,verbatim_section,sample_id,sample_rows,sample_link_uid,name_key,name_n,name_candidate_uid,matched_uid,link_method,role_note
+SZ-disposal-13038331-3,微信平台“小玲家的茶”（视频号“红茶老茶馆”）,Seller / operator,金骏眉（茶叶）,,,Disposal / follow-up,2026-10-23,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13038331.html,data/raw/multisource/disposal_13038331.html,"一、微信平台“小玲家的茶”（视频号“红茶老茶馆”）经营的金骏眉（茶叶）
+
+　　微信平台店铺“小玲家的茶”（视频号“红茶老茶馆”）经营的金骏眉（茶叶），柠檬黄不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局已依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“小玲家的茶”(视频号“红茶老茶馆”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13038331-5,深圳爱吃素贸易有限公司,Seller / operator,素牛肉干（大豆制品）,GBJ26000000004630923ZX,深市监南处罚〔2026〕南头223号,Disposal / follow-up,2026-10-23,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13038331.html,data/raw/multisource/disposal_13038331.html,"二、深圳爱吃素贸易有限公司销售的素牛肉干（大豆制品）
+
+　　（一）国家市场监督管理总局委托黑龙江省质量监督检测研究院抽检的深圳爱吃素贸易有限公司销售的素牛肉干（大豆制品）（抽样单编号：GBJ26000000004630923ZX，规格型号：300g/袋，生产日期：2026年2月25日，标称生产企业名称：昌德珍实业有限公司），日落黄项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳爱吃素贸易有限公司销售超范围、超限量使用食品添加剂的食品、采购时未尽进货查验义务的行为，违反了《中华人民共和国食品安全法》第三十四条第四项、第五十三条第一款、第二款的规定。依据《中华人民共和国行政处罚法》第五条第二款、第六条、《中华人民共和国食品安全法》第一百二十四条第一款第三项、第一百二十六条第一款第三项、《深圳经济特区食品安全监督条例》第一百一十五条的规定，深圳市市场监督管理局南山监管局责令深圳爱吃素贸易有限公司立即改正违法行为并作如下行政处罚：1.给予警告；2.没收违法所得人民币1404.33元；3.罚款人民币500元；4.对深圳爱吃素贸易有限公司食品安全第一责任人处罚款金额百分之十，即人民币50元罚款（行政处罚决定书编号：深市监南处罚〔2026〕南头223号）。",GBJ26000000004630923ZX,,,深圳爱吃素贸易有限公司,1,SZD-c5523b4a18a14831247f,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13038331-7,深圳市爱信诚餐饮管理有限公司,Manufacturer,DL可可椰椰魔方生酮吐司,GJC25000000361331725ZX,深市监宝处罚〔2026〕132号,Disposal / follow-up,2026-10-23,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13038331.html,data/raw/multisource/disposal_13038331.html,"三、深圳市爱信诚餐饮管理有限公司委托生产并销售的DL可可椰椰魔方生酮吐司
+
+　　（一）国家市场监督管理总局委托厦门海关技术中心抽检的标称深圳市爱信诚餐饮管理有限公司委托生产并销售的DL可可椰椰魔方生酮吐司（抽样单编号：GJC25000000361331725ZX，规格型号：470g/盒，生产日期：2026年5月14日，标称生产企业名称：深圳市爱信诚餐饮管理有限公司宝安分公司），诱惑红项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求，菌落总数项目不符合GB 7099-2015《食品安全国家标准 糕点、面包》要求。
+
+　　（二）经查明，深圳市爱信诚餐饮管理有限公司已于2024年8月5日被载入经营异常名录，该不合格批次产品由深圳市爱信诚餐饮管理有限公司宝安分公司生产销售，深圳市市场监督管理局宝安监管局已对深圳市爱信诚餐饮管理有限公司宝安分公司做出行政处罚（行政处罚决定书编号：深市监宝处罚〔2026〕132号）。上述有关情况已通报余杭区市场监督管理局。",GJC25000000361331725ZX,,,深圳市爱信诚餐饮管理有限公司,2,SZD-7d65ce9926b055a0fb8e,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13036120-3,深圳德物营养健康科技有限公司委托,Manufacturer,每日沙琪玛（糕点）,GJC26000000443040496ZX,,Risk control,2026-10-22,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13036120.html,data/raw/multisource/disposal_13036120.html,"一、深圳德物营养健康科技有限公司委托生产的每日沙琪玛（糕点）
+
+　　（一）国家市场监督管理总局委托河南省食品和盐业检验技术研究院（河南省粮油饲料产品质量监督检验中心）抽检的深圳德物营养健康科技有限公司委托生产的每日沙琪玛（糕点）〔抽样单编号：GJC26000000443040496ZX，规格型号：200g（20g×10）/盒，生产日期：2026年5月22日，标称生产企业名称：芜湖趣味多食品有限公司〕，糖项目不符产品明示质量要求、GB 28050-2011《食品安全国家标准 预包装食品营养标签通则》要求。
+
+　　（二）2026年9月22日，深圳市市场监督管理局宝安监管局向当事企业深圳德物营养健康科技有限公司送达不合格报告并开展现场检查。深圳德物营养健康科技有限公司共委托芜湖趣味多食品有限公司生产该批次不合格产品100盒，已全部销售完毕，已按要求启动召回程序，网络销售平台已下架该批次不合格产品。深圳市市场监督管理局宝安监管局已责令深圳德物营养健康科技有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GJC26000000443040496ZX,,,深圳德物营养健康科技有限公司委托,,,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13036120-5,深圳市俄有礼食品贸易有限公司深业上城分公司,Seller / operator,哈蜜森®牌椴树蜂蜜,GJC26000000009831107ZX,,Risk control,2026-10-22,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13036120.html,data/raw/multisource/disposal_13036120.html,"二、深圳市俄有礼食品贸易有限公司深业上城分公司销售的哈蜜森®牌椴树蜂蜜
+
+　　（一）国家市场监督管理总局委托深圳海关食品检验检疫技术中心抽检的深圳市俄有礼食品贸易有限公司深业上城分公司销售的哈蜜森®牌椴树蜂蜜（抽样单编号：GJC26000000009831107ZX，规格型号：500克/瓶，生产日期：2025年5月5日，标称生产企业名称：Taiga Organica LLC），呋喃西林代谢物项目不符合农业农村部公告 第250号《食品动物中禁止使用的药品及其他化合物清单》要求。
+
+　　（二）2026年9月7日，深圳市市场监督管理局福田监管局向当事企业深圳市俄有礼食品贸易有限公司深业上城分公司送达不合格报告并开展现场检查。深圳市俄有礼食品贸易有限公司深业上城分公司共购入该批次不合格产品36瓶，已销售35瓶，下架销毁1瓶，已按要求启动召回程序。深圳市市场监督管理局福田监管局已责令深圳市俄有礼食品贸易有限公司深业上城分公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GJC26000000009831107ZX,,,深圳市俄有礼食品贸易有限公司深业上城分公司,2,SZD-fc05bd049878f3095422,,Ambiguous name; review required,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13022401-3,微信平台“善养食补”,Seller / operator,莲子百合山药粉（方便食品）,,,Risk control,2026-10-15,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13022401.html,data/raw/multisource/disposal_13022401.html,"一、微信平台“善养食补”销售的莲子百合山药粉（方便食品）
+
+　　微信平台店铺“善养食补”（视频号“养元堂滋补”）销售的莲子百合山药粉（方便食品），大肠菌群、霉菌不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为南阳市卧龙区武州商贸行（个体工商户），注册地址为河南省南阳市卧龙区蒲山镇火星庙村乔庄11组56号。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“善养食补”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13022401-5,微信平台“仙小里滋补”,Seller / operator,黄精五黑八珍糕,,,Risk control,2026-10-15,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13022401.html,data/raw/multisource/disposal_13022401.html,"二、微信平台“仙小里滋补”销售的黄精五黑八珍糕
+
+　　微信平台店铺“仙小里滋补”（视频号“阿玥-山野拾光”）销售的黄精五黑八珍糕，过氧化值（以脂肪计）不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为南京玥一星旅网络科技有限公司，注册地址为江苏省南京市雨花台区绿都大道13号1幢1012室。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“仙小里滋补”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13022401-7,微信平台“食尚生鲜优选”,Seller / operator,梅干菜（腌菜）,,,Risk control,2026-10-15,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13022401.html,data/raw/multisource/disposal_13022401.html,"三、微信平台“食尚生鲜优选”销售的梅干菜（腌菜）
+
+　　微信平台店铺“食尚生鲜优选”（视频号“山里味露露”）销售的梅干菜（腌菜），铅（以Pb计）不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为枣庄市山亭区好滋味食品商行（个体工商户），注册地址为山东省枣庄市山亭桑村镇蒋沟村蒋沟公交站北82米路东。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。
+
+　　不合格食品标称生产者杭州萧山义蓬越味菜厂在法定期限内提出了假冒异议申请，目前异议正在办理中。不合格食品经营者枣庄市山亭区好滋味食品商行（个体工商户）已由所在地山亭区市场监督管理局开展调查。",,,,微信平台“食尚生鲜优选”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13022401-9,微信平台“其妙电选企业店”,Seller / operator,羽衣甘蓝蔬脆片（香辣味）（含油型膨化食品）,,,Risk control,2026-10-15,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13022401.html,data/raw/multisource/disposal_13022401.html,"四、微信平台“其妙电选企业店”销售的羽衣甘蓝蔬脆片（香辣味）（含油型膨化食品）
+
+　　微信平台店铺“其妙电选企业店”（视频号“小熊猫大掌柜”）销售的羽衣甘蓝蔬脆片（香辣味）（含油型膨化食品），菌落总数、大肠菌群不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为厦门电选商贸有限公司，注册地址为厦门火炬高新区火炬园新丰三路16号日华国际大厦501室I11单元。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“其妙电选企业店”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13014971-3,深圳市金甲餐饮管理有限公司,Seller / operator,姜,GBJ26000000003750990ZX,,Risk control,2026-10-10,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13014971.html,data/raw/multisource/disposal_13014971.html,"一、深圳市金甲餐饮管理有限公司销售的姜
+
+　　（一）国家市场监督管理总局委托深圳市计量质量检测研究院抽检的深圳市金甲餐饮管理有限公司销售的姜（抽样单编号：GBJ26000000003750990ZX，购进日期：2026年7月31日），甲拌磷项目不符合GB 2763-2026《食品安全国家标准 食品中农药最大残留限量》要求。
+
+　　（二）2026年8月26日，深圳市市场监督管理局宝安监管局向当事企业深圳市金甲餐饮管理有限公司送达不合格报告并开展现场检查。深圳市金甲餐饮管理有限公司共购进该批次不合格产品40kg，17kg已使用完毕无法召回（其中6.2kg被抽检使用），其余已全部销毁。深圳市金甲餐饮管理有限公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局宝安监管局已开展溯源调查，已责令深圳市金甲餐饮管理有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GBJ26000000003750990ZX,,,深圳市金甲餐饮管理有限公司,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13014971-5,深圳市宝安区笨罗卜浏阳菜馆（个体工商户）,Seller / operator,辣椒（鸡肠红椒）,GBJ26000000003751031ZX,,Risk control,2026-10-10,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13014971.html,data/raw/multisource/disposal_13014971.html,"二、深圳市宝安区笨罗卜浏阳菜馆（个体工商户）销售的辣椒（鸡肠红椒）
+
+　　（一）国家市场监督管理总局委托深圳市计量质量检测研究院抽检的深圳市宝安区笨罗卜浏阳菜馆（个体工商户）销售的辣椒（鸡肠红椒）（抽样单编号：GBJ26000000003751031ZX，购进日期：2026年8月4日），镉（以Cd计）项目不符合GB 2762-2022《食品安全国家标准 食品中污染物限量》要求。
+
+　　（二）2026年8月28日，深圳市市场监督管理局宝安监管局向当事企业深圳市宝安区笨罗卜浏阳菜馆（个体工商户）送达不合格报告并开展现场检查。深圳市宝安区笨罗卜浏阳菜馆（个体工商户）共购进该批次不合格产品50kg，已全部使用完毕无法召回（其中3.2kg被抽检使用）。深圳市宝安区笨罗卜浏阳菜馆（个体工商户）在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局宝安监管局已开展溯源调查，已责令深圳市宝安区笨罗卜浏阳菜馆（个体工商户）进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GBJ26000000003751031ZX,,,深圳市宝安区笨罗卜浏阳菜馆(个体工商户),1,SZD-ab9ab76c7f8e4024191b,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13014971-7,深圳市佰新餐饮管理有限公司第二分公司,Seller / operator,辣椒（大红尖椒）,GBJ26000000003751022ZX,,Risk control,2026-10-10,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13014971.html,data/raw/multisource/disposal_13014971.html,"三、深圳市佰新餐饮管理有限公司第二分公司销售的辣椒（大红尖椒）
+
+　　（一）国家市场监督管理总局委托深圳市计量质量检测研究院抽检的深圳市佰新餐饮管理有限公司第二分公司销售的辣椒（大红尖椒）（抽样单编号：GBJ26000000003751022ZX，购进日期：2026年8月4日），呋虫胺，噻虫胺项目不符合GB 2763-2026《食品安全国家标准 食品中农药最大残留限量》要求。
+
+　　（二）2026年8月17日，深圳市市场监督管理局罗湖监管局向当事企业深圳市佰新餐饮管理有限公司第二分公司送达不合格报告并开展现场检查。深圳市佰新餐饮管理有限公司第二分公司共购进该批次不合格产品7.5kg，已全部使用完毕无法召回（其中3kg被抽检使用）。深圳市佰新餐饮管理有限公司第二分公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局罗湖监管局已开展溯源调查，已责令深圳市佰新餐饮管理有限公司第二分公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GBJ26000000003751022ZX,,,深圳市佰新餐饮管理有限公司第二分公司,1,SZD-c28c70842b4d12528219,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13014701-3,深圳市爱信诚餐饮管理有限公司宝安分公司,Manufacturer,DL可可椰椰魔方生酮吐司,GJC25000000361331725ZX,深市监宝处罚〔2026〕132号,Disposal / follow-up,2026-10-10,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13014701.html,data/raw/multisource/disposal_13014701.html,"一、深圳市爱信诚餐饮管理有限公司宝安分公司生产的DL可可椰椰魔方生酮吐司
+
+　　（一）深圳市爱信诚餐饮管理有限公司宝安分公司生产的DL可可椰椰魔方生酮吐司（抽样单编号：GJC25000000361331725ZX，规格型号：470g/盒，生产日期：2026年05月14日），诱惑红项目不符合 GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求，菌落总数项目不符合 GB 7099-2015《食品安全国家标准 糕点、面包》要求。
+
+　　（二）深圳市市场监督管理局宝安监管局向当事人深圳市爱信诚餐饮管理有限公司宝安分公司送达不合格检验报告，并同步开展现场核查。经现场核查，该批次DL可可椰椰魔方生酮吐司共计生产94个，已督促企业按照规定完成产品召回工作。经立案查明，该企业生产上述不合格DL可可椰椰魔方生酮吐司的行为，违反了《中华人民共和国食品安全法》第三十四条第（四）项、第（十三）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第一款第(三)项和第二款的规定，深圳市市场监督管理局宝安监管局责令当事人改正违法行为，并作出行政处罚（行政处罚决定书编号：深市监宝处罚〔2026〕132号）。经排查确认，该批次产品不合格主要原因为企业生产过程中对产品质量控制不严，目前企业已完成整改，并通过深圳市市场监督管理局宝安监管局复查验收。",GJC25000000361331725ZX,,,深圳市爱信诚餐饮管理有限公司宝安分公司,1,SZD-1086c9a48b95b9631bb0,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13014701-5,深圳市碧源饮水设备有限公司,Manufacturer,天脉泉®包装饮用水,GBJ25000000004952243ZX,深市监罗处罚〔2026〕129号,Disposal / follow-up,2026-10-10,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13014701.html,data/raw/multisource/disposal_13014701.html,"二、深圳市碧源饮水设备有限公司生产的天脉泉®包装饮用水
+
+　　（一）深圳市碧源饮水设备有限公司生产的天脉泉®包装饮用水（抽样单编号：GBJ25000000004952243ZX，规格型号：16.8 升/桶，生产日期：2026年04月27日），大肠菌群，铜绿假单胞菌项目不符合GB 19298-2014《食品安全国家标准 包装饮用水》要求。
+
+　　（二）深圳市市场监督管理局罗湖监管局向当事人深圳市碧源饮水设备有限公司送达不合格检验报告，并同步开展现场核查。经现场核查，该批次天脉泉®包装饮用水共计生产161桶，已督促企业按照规定完成产品召回工作。经立案查明，该企业生产上述不合格天脉泉®包装饮用水的行为，违反《中华人民共和国食品安全法》第三十四条第十三项规定。依据《中华人民共和国食品安全法》第一百二十四条第二款，《中华人民共和国行政处罚法》第二十八条第一款以及《深圳经济特区食品安全监督条例》第一百一十五条的规定，深圳市市场监督管理局罗湖监管局责令当事人改正违法行为，并作出行政处罚（行政处罚决定书编号：深市监罗处罚〔2026〕129号）。经排查确认，该批次产品不合格主要原因为山泉水原水预处理、杀菌等生产过程控制不严，目前企业已完成整改，并通过深圳市市场监督管理局罗湖监管局复查验收。",GBJ25000000004952243ZX,,,深圳市碧源饮水设备有限公司,1,SZD-30d1ecb670bbdaa77215,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-13014695-3,深圳睿文大健康投资有限公司委托,Manufacturer,裕满分·草本露酒,GJC25000000361331611ZX,深市监福处罚〔2026〕莲花49号,Disposal / follow-up,2026-10-10,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_13014695.html,data/raw/multisource/disposal_13014695.html,"一、深圳睿文大健康投资有限公司委托生产的裕满分·草本露酒
+
+　　（一）国家市场监督管理总局委托厦门海关技术中心抽检的深圳睿文大健康投资有限公司委托清远市豪久药业有限责任公司生产的裕满分·草本露酒（抽样单编号：GJC25000000361331611ZX，规格型号：100ml×5瓶/盒，36%vol，生产日期：2025年9月10日），酒精度项目不符合产品明示质量要求、GB/T 27588-2011《露酒》要求。
+
+　　（二）经查明，深圳睿文大健康投资有限公司委托生产的产品其标签标示的酒精度与经检验实测酒精度不符的行为，违反了《中华人民共和国食品安全法》第七十一条第三款的规定。依据《中华人民共和国行政处罚法》第二十八条第一款、《中华人民共和国食品安全法》第一百二十五条第一款第（二）项、《深圳经济特区食品安全监督条例》第一百一十五条的规定，深圳市市场监督管理局福田监管局责令深圳睿文大健康投资有限公司立即改正违法行为并处如下行政处罚：1.罚款人民币5000元；2.对深圳睿文大健康投资有限公司食品安全第一责任人处罚款金额百分之十，即人民币500元罚款（行政处罚决定书编号：深市监福处罚〔2026〕莲花49号）。",GJC25000000361331611ZX,,,深圳睿文大健康投资有限公司委托,,,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12993522-3,深圳市罗湖区南湖街道春莱泰式奶茶冷饮店（个体工商户）,Seller / operator,泰式传统红奶茶（自制）,GBJ26000000003749501ZX,,Risk control,2026-09-21,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12993522.html,data/raw/multisource/disposal_12993522.html,"一、深圳市罗湖区南湖街道春莱泰式奶茶冷饮店（个体工商户）销售的泰式传统红奶茶（自制）
+
+　　（一）国家市场监督管理总局委托深圳市计量质量检测研究院抽检的深圳市罗湖区南湖街道春莱泰式奶茶冷饮店（个体工商户）销售的泰式传统红奶茶（自制）（抽样单编号：GBJ26000000003749501ZX，生产日期：2026年7月22日），日落黄项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）2026年8月21日，深圳市市场监督管理局罗湖监管局向当事企业深圳市罗湖区南湖街道春莱泰式奶茶冷饮店（个体工商户）送达不合格报告并开展现场检查。深圳市罗湖区南湖街道春莱泰式奶茶冷饮店（个体工商户）共自制该批次不合格产品20杯，已全部销售，因不合格产品为现制现售饮品，无法召回。深圳市罗湖区南湖街道春莱泰式奶茶冷饮店（个体工商户）在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局罗湖监管局已责令深圳市罗湖区南湖街道春莱泰式奶茶冷饮店（个体工商户）进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GBJ26000000003749501ZX,,,深圳市罗湖区南湖街道春莱泰式奶茶冷饮店(个体工商户),1,SZD-5ce876c013fdb27074ab,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12993522-5,微信平台“天天蜜严选”,Seller / operator,土蜂蜜,,,Risk control,2026-09-21,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12993522.html,data/raw/multisource/disposal_12993522.html,"二、微信平台“天天蜜严选”销售的土蜂蜜
+
+　　微信平台店铺“天天蜜严选”（视频号“深山原蜜农户”）销售的土蜂蜜（标称委托生产企业为山东省临沂市沂蒙山蜂香阁蜂蜜农场），果糖和葡萄糖、麦芽糖不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为浮梁县初遇百货经营部（个体工商户），注册地址为景德镇市浮梁县湘湖镇湘湖村街路116号。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“天天蜜严选”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12993521-5,微信平台“阿克苏柒疆果业供应链”（视频号“柒疆果业”）,Seller / operator,小白杏干（水果制品）,,,Disposal / follow-up,2026-09-21,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12993521.html,data/raw/multisource/disposal_12993521.html,"二、微信平台“阿克苏柒疆果业供应链”（视频号“柒疆果业”）经营的小白杏干（水果制品）
+
+　　微信平台店铺“阿克苏柒疆果业供应链”（视频号“柒疆果业”）经营的小白杏干（水果制品），二氧化硫残留量不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局已依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“阿克苏柒疆果业供应链”(视频号“柒疆果业”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12993521-7,微信平台“古良人食养”（视频号“古良人食养”）,Seller / operator,核桃芝麻黑豆粉,,,Disposal / follow-up,2026-09-21,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12993521.html,data/raw/multisource/disposal_12993521.html,"三、微信平台“古良人食养”（视频号“古良人食养”）经营的核桃芝麻黑豆粉
+
+　　微信平台店铺“古良人食养”（视频号“古良人食养”）经营的核桃芝麻黑豆粉，大肠菌群、霉菌不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局已依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“古良人食养”(视频号“古良人食养”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12993521-9,微信平台“比奇宝食品”（视频号“零食饮料批发一流芳”）,Seller / operator,甘草橄榄,,,Disposal / follow-up,2026-09-21,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12993521.html,data/raw/multisource/disposal_12993521.html,"四、微信平台“比奇宝食品”（视频号“零食饮料批发一流芳”）经营的甘草橄榄
+
+　　微信平台店铺“比奇宝食品”（视频号“零食饮料批发一流芳”）经营的甘草橄榄，二氧化硫残留量、乙二胺四乙酸二钠不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局已依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“比奇宝食品”(视频号“零食饮料批发一流芳”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12985213-3,深圳市礼悦食品有限公司,Manufacturer,鸡仔饼（热加工）,GZJ26440300003737704,深市监宝处罚〔2026〕116号,Disposal / follow-up,2026-09-17,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12985213.html,data/raw/multisource/disposal_12985213.html,"一、深圳市礼悦食品有限公司生产的鸡仔饼（热加工）
+
+　　（一）深圳市礼悦食品有限公司生产的鸡仔饼（热加工）（抽样单编号：GZJ26440300003737704，规格型号：150g/盒，生产日期：2026年04月09日），酸价(以脂肪计)(KOH)项目不符合GB 7099-2015《食品安全国家标准 糕点、面包》相关要求。
+
+　　（二）深圳市市场监督管理局宝安监管局向当事人深圳市礼悦食品有限公司送达不合格检验报告，并同步开展现场核查。经现场核查，该批次鸡仔饼共计生产90盒，已督促企业按照规定完成产品召回工作。经立案查明，该企业生产上述不合格鸡仔饼（热加工）的行为，违反《中华人民共和国食品安全法》第三十四条第十三项规定。依据《中华人民共和国食品安全法》第一百二十四条第一款、第二款，《中华人民共和国行政处罚法》第五条第二款、第二十八条第一款以及《深圳经济特区食品安全监督条例》第一百一十五条的规定，深圳市市场监督管理局宝安监管局责令当事人改正违法行为，并作出行政处罚（行政处罚决定书编号：深市监宝处罚〔2026〕116号）。经排查确认，该批次产品不合格主要原因为工艺过程控制不严，目前企业已完成整改，并通过深圳市市场监督管理局宝安监管局复查验收。",GZJ26440300003737704,,,深圳市礼悦食品有限公司,1,SZD-369682d7b3f113d9069c,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12985213-5,深圳怡济堂食品有限公司,Manufacturer,梨汤,GZJ26440300003738390,深市监龙处罚〔2026〕89号,Disposal / follow-up,2026-09-17,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12985213.html,data/raw/multisource/disposal_12985213.html,"二、深圳怡济堂食品有限公司生产的梨汤
+
+　　（一）深圳怡济堂食品有限公司生产的梨汤（抽样单编号：GZJ26440300003738390，规格型号：350ml/瓶，生产日期：2026年3月16日），菌落总数项目不符合GB 7101-2022《食品安全国家标准 饮料》要求。
+
+　　（二）深圳市市场监督管理局龙岗监管局向当事人深圳怡济堂食品有限公司送达不合格检验报告并开展现场检查。经查，该批次不合格产品共计生产522瓶，已督促企业按要求完成召回工作。经立案查明，当事人生产不合格梨汤的行为，违反了《中华人民共和国食品安全法》第三十四条第（十三）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第二款、《中华人民共和国行政处罚法》第二十八条第一款、第三十二条第（一）项和《深圳经济特区食品安全监督条例》第一百一十五条的规定，深圳市市场监督管理局龙岗监管局责令其改正违法行为，并作出行政处罚（行政处罚决定书编号：深市监龙处罚〔2026〕89号）。经排查确认，该批次产品不合格的主要原因是生产过程控制不严，目前企业已完成整改，并通过深圳市市场监督管理局龙岗监管局复查验收。",GZJ26440300003738390,,,深圳怡济堂食品有限公司,,,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12985213-7,深圳市佳晟食品有限公司,Manufacturer,沙姜猪手,GZJ26440300003738674,深市监龙处罚〔2026〕110号,Disposal / follow-up,2026-09-17,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12985213.html,data/raw/multisource/disposal_12985213.html,"三、深圳市佳晟食品有限公司生产的沙姜猪手
+
+　　（一）深圳市佳晟食品有限公司生产的沙姜猪手（抽样单编号：GZJ26440300003738674，生产日期：2026年4月11日，规格型号：计量称重），菌落总数，大肠菌群项目不符合GB19295-2021《食品安全国家标准 速冻面米与调制食品》要求，单核细胞增生李斯特氏菌项目不符合GB 31607-2021《食品安全国家标准 散装即食食品中致病菌限量》要求。
+
+　　（二）深圳市市场监督管理局龙岗监管局向当事人深圳市佳晟食品有限公司送达不合格检验报告并开展现场检查。经查，该抽检批次不合格产品共计生产27kg，已督促企业按要求完成召回工作。经立案查明，当事人生产不合格沙姜猪手的行为，违反了《中华人民共和国食品安全法》第三十四条第（二）项、第（十三）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第二款、《中华人民共和国行政处罚法》第二十八条第一款、第三十二条第（一）项和《深圳经济特区食品安全监督条例》第一百一十五条的规定，深圳市市场监督管理局龙岗监管局责令其改正违法行为，并作出行政处罚（行政处罚决定书编号：深市监龙处罚〔2026〕110号）。经排查确认，该批次产品不合格的主要原因是生产过程控制不严，目前企业已完成整改，并通过深圳市市场监督管理局龙岗监管局复查验收。",GZJ26440300003738674,,,深圳市佳晟食品有限公司,,,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12971339-3,深圳市乐落食食品有限公司,Seller / operator,客家腐竹,GJC25000000002961884ZX,,Disposal / follow-up,2026-09-08,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12971339.html,data/raw/multisource/disposal_12971339.html,"一、深圳市乐落食食品有限公司销售的客家腐竹
+
+　　（一）国家市场监督管理总局委托福建省产品质量检测研究院抽检的深圳市乐落食食品有限公司销售的客家腐竹（抽样单编号：GJC25000000002961884ZX，规格型号：280克/袋，生产日期：2026年3月26日，标称生产企业名称：平远县老四豆制品厂），蛋白质项目不符合GB/T 22106-2008《非发酵豆制品》要求。
+
+　　（二）经查明，深圳市乐落食食品有限公司销售不合格食品的行为，违反了《中华人民共和国食品安全法》第七十一条第一款的规定。鉴于当事人初次违法，能如实说明进货来源，未发生食品安全事故且立即改正，依据《中华人民共和国食品安全法》第一百二十五条第一款第（二）项以及《中华人民共和国行政处罚法》第三十三条第一款、第三款的规定，深圳市市场监督管理局南山监管局对深圳市乐落食食品有限公司免予行政处罚，进行以下教育：1.加强法律法规学习；2.规范经营行为，遵守行政管理秩序（不予行政处罚决定书编号：深市监南不罚〔2026〕桃源25号）。",GJC25000000002961884ZX,,,深圳市乐落食食品有限公司,1,SZD-1a7901fb8425bb8804e0,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12971339-5,深圳市欧美汇贸易有限公司进口并,Seller / operator,路易斯安那辣椒酱,GBJ26000000004530126ZX,深市监南处罚〔2026〕蛇口112号,Disposal / follow-up,2026-09-08,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12971339.html,data/raw/multisource/disposal_12971339.html,"二、深圳市欧美汇贸易有限公司进口并销售的路易斯安那辣椒酱
+
+　　（一）国家市场监督管理总局委托广东省科学院生物与医学工程研究所抽检的深圳市欧美汇贸易有限公司进口并销售的路易斯安那辣椒酱（抽样单编号：GBJ26000000004530126ZX，规格型号：177毫升/瓶，生产日期：2025年5月28日，标称原产国：美国），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市欧美汇贸易有限公司进口并销售超限量使用食品添加剂的食品的行为，违反了《中华人民共和国食品安全法》第三十四条第（四）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项、《深圳经济特区食品安全监督条例》第一百一十五条及《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第二款、第三十二条第（一）项的规定，深圳市市场监督管理局南山监管局责令深圳市欧美汇贸易有限公司立即改正违法行为并处以下行政处罚：1.没收违法所得人民币3829.5元；2.罚款人民币60000元；3.对深圳市欧美汇贸易有限公司食品安全第一责任人处罚款金额百分之十，即人民币6000元罚款（行政处罚决定书编号：深市监南处罚〔2026〕蛇口112号）。",GBJ26000000004530126ZX,,,深圳市欧美汇贸易有限公司进口并,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12971339-7,深圳市润控食品有限公司委托,Manufacturer,三文鱼切片,GBJ25000000004532553ZX,深市监罗处罚〔2026〕127号,Disposal / follow-up,2026-09-08,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12971339.html,data/raw/multisource/disposal_12971339.html,"三、深圳市润控食品有限公司委托生产的三文鱼切片
+
+　　（一）国家市场监督管理总局委托广东省科学院生物与医学工程研究所抽检的深圳市润控食品有限公司委托润控食品供应链（广东）有限公司生产的三文鱼切片〔抽样单编号：GBJ25000000004532553ZX，规格型号：89克（含调味包9克）/盒，生产日期：2026年5月6日〕，大肠菌群项目不符合GB 10136-2015《食品安全国家标准 动物性水产制品》要求。
+
+　　（二）经查明，深圳市润控食品有限公司委托生产不合格食品的行为，违反了《中华人民共和国食品安全法》第三十四条第一款第十三项的规定。依据《中华人民共和国食品安全法》第一百二十四条第二款、《中华人民共和国行政处罚法》第五条第二款、第二十八条第一款以及《深圳经济特区食品安全监督条例》第一百一十五条的规定，深圳市市场监督管理局罗湖监管局责令深圳市润控食品有限公司立即改正违法行为并处以下行政处罚：1.罚款人民币50000元；2.没收违法所得人民币4011.28元；3.对深圳市润控食品有限公司食品安全第一责任人处罚款金额百分之十，即人民币5000元罚款（行政处罚决定书编号：深市监罗处罚〔2026〕127号）。",GBJ25000000004532553ZX,,,深圳市润控食品有限公司委托,,,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12955973-3,微信平台“古良人食养”,Seller / operator,核桃芝麻黑豆粉,,,Risk control,2026-08-27,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12955973.html,data/raw/multisource/disposal_12955973.html,"一、微信平台“古良人食养”销售的核桃芝麻黑豆粉
+
+　　微信平台店铺“古良人食养”（视频号“古良人食养”）销售的核桃芝麻黑豆粉（标称生产企业为山东谷悦食品有限公司），大肠菌群、霉菌不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为山东古良人食品有限公司，注册地址为山东省潍坊市奎文区廿里堡街道车站一街7号中百实业院内2幢（一楼东1）。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“古良人食养”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12955973-5,微信平台“阿克苏柒疆果业供应链”,Seller / operator,小白杏干（水果制品）,,,Risk control,2026-08-27,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12955973.html,data/raw/multisource/disposal_12955973.html,"二、微信平台“阿克苏柒疆果业供应链”销售的小白杏干（水果制品）
+
+　　微信平台店铺“阿克苏柒疆果业供应链”（视频号“柒疆果业”）销售的小白杏干（水果制品），二氧化硫残留量不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为阿拉尔市葱疆蒜商贸有限公司，注册地址为新疆阿拉尔市13团电商创业基地1层101室。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“阿克苏柒疆果业供应链”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12948363-3,深圳市欧美汇贸易有限公司进口并,Seller / operator,路易斯安那辣椒酱,GBJ26000000004530126ZX,,Risk control,2026-08-24,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12948363.html,data/raw/multisource/disposal_12948363.html,"一、深圳市欧美汇贸易有限公司进口并销售的路易斯安那辣椒酱
+
+　　（一）国家市场监督管理总局委托广东省科学院生物与医学工程研究所抽检的深圳市欧美汇贸易有限公司进口并销售的路易斯安那辣椒酱（抽样单编号：GBJ26000000004530126ZX，规格型号：177毫升/瓶，生产日期：2025年5月28日，标称原产国：美国），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）2026年5月14日，深圳市市场监督管理局南山监管局向当事企业深圳市欧美汇贸易有限公司送达不合格报告并开展现场检查。深圳市欧美汇贸易有限公司共进口该批次不合格产品2880瓶，已销售610瓶，召回的147瓶及库存的2270瓶已全部销毁。深圳市欧美汇贸易有限公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局南山监管局已责令深圳市欧美汇贸易有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GBJ26000000004530126ZX,,,深圳市欧美汇贸易有限公司进口并,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12948363-7,珈辰食品（深圳）有限公司,Manufacturer,泰式绿茶,GJC26000000606400046ZX,,Risk control,2026-08-24,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12948363.html,data/raw/multisource/disposal_12948363.html,"三、珈辰食品（深圳）有限公司委托生产并销售的泰式绿茶
+
+　　（一）国家市场监督管理总局委托广州检验检测认证集团有限公司抽检的珈辰食品（深圳）有限公司委托生产并销售的泰式绿茶（抽样单编号：GJC26000000606400046ZX，规格型号：200g/袋，生产日期：2026年4月8日，标称生产企业名称：福安市荣荣伟业农业有限公司），柠檬黄，日落黄，亮蓝项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）2026年5月26日，深圳市市场监督管理局龙华监管局前往珈辰食品（深圳）有限公司送达不合格报告并开展现场检查。珈辰食品（深圳）有限公司共委托福安市荣荣伟业农业有限公司生产该批次不合格产品448袋，已销售74袋，剩余374袋已退回生产厂家，召回了17袋，网络销售平台已下架该批次不合格产品。珈辰食品（深圳）有限公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局龙华监管局已责令珈辰食品（深圳）有限公司进行整改,并依法对该企业立案调查，目前该案件正在办理中。",GJC26000000606400046ZX,,,珈辰食品(深圳)有限公司,1,SZD-c084038acc2d054c2860,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12944691-3,深圳飞速思享生物科技有限公司,Manufacturer,思速力®维C炸弹™（运动营养食品）,GJC26000000004631948ZX,,Risk control,2026-08-20,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12944691.html,data/raw/multisource/disposal_12944691.html,"一、深圳飞速思享生物科技有限公司委托生产并销售的思速力®维C炸弹™（运动营养食品）
+
+　　（一）国家市场监督管理总局委托黑龙江省质量监督检测研究院对深圳飞速思享生物科技有限公司委托生产并销售的思速力®维C炸弹™〔抽样单编号：GJC26000000004631948ZX，规格型号：360mL（60mL/瓶×6瓶）/盒，生产日期：2025年5月7日，标称生产企业名称：山东康美药业有限公司〕，维生素C项目不符合GB 24154-2015《食品安全国家标准 运动营养食品通则》和GB 13432-2013《食品安全国家标准 预包装特殊膳食用食品标签》、产品明示要求。
+
+　　（二）2026年7月3日，深圳市市场监督管理局福田监管局向当事企业深圳飞速思享生物科技有限公司送达不合格报告并开展现场检查。深圳飞速思享生物科技有限公司共委托山东康美药业有限公司生产该批次不合格产品700盒，已销售308盒，已按要求启动召回程序。深圳飞速思享生物科技有限公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局福田监管局已责令深圳飞速思享生物科技有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GJC26000000004631948ZX,,,深圳飞速思享生物科技有限公司,1,SZD-4fe9e834fdbe8b2eded0,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12938678-3,微信平台“内蒙古优质特产”（视频号“半亩老农-久米”）,Seller / operator,葵花籽（原味）,,,Disposal / follow-up,2026-08-17,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12938678.html,data/raw/multisource/disposal_12938678.html,"一、微信平台“内蒙古优质特产”（视频号“半亩老农-久米”）经营的葵花籽（原味）
+
+　　微信平台店铺“内蒙古优质特产”（视频号“半亩老农-久米”）经营的葵花籽（原味），过氧化值（以脂肪计）不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“内蒙古优质特产”(视频号“半亩老农-久米”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12938678-5,微信平台“福禄娃休闲零食”（视频号“中国广电好物严选官方账号”）,Seller / operator,就是一根筋（调味面制品）,,,Disposal / follow-up,2026-08-17,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12938678.html,data/raw/multisource/disposal_12938678.html,"二、微信平台“福禄娃休闲零食”（视频号“中国广电好物严选官方账号”）经营的就是一根筋（调味面制品）
+
+　　微信平台店铺“福禄娃休闲零食”（视频号“中国广电好物严选官方账号”）经营的就是一根筋（调味面制品），甜蜜素（以环己基氨基磺酸计）不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“福禄娃休闲零食”(视频号“中国广电好物严选官方账号”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12938678-7,微信平台“鑫山农果园食品特产店”（视频号“开口杏仁原产地”）,Seller / operator,沙果干,,,Disposal / follow-up,2026-08-17,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12938678.html,data/raw/multisource/disposal_12938678.html,"三、微信平台“鑫山农果园食品特产店”（视频号“开口杏仁原产地”）经营的沙果干
+
+　　微信平台店铺“鑫山农果园食品特产店”（视频号“开口杏仁原产地”）经营的沙果干，山梨酸及其钾盐（以山梨酸计）不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“鑫山农果园食品特产店”(视频号“开口杏仁原产地”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12909196-3,深圳睿文大健康投资有限公司委托,Manufacturer,裕满分·草本露酒,GJC25000000361331611ZX,,Risk control,2026-07-24,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12909196.html,data/raw/multisource/disposal_12909196.html,"一、深圳睿文大健康投资有限公司委托生产的裕满分·草本露酒
+
+　　（一）国家市场监督管理总局委托厦门海关技术中心抽检的深圳睿文大健康投资有限公司委托清远市豪久药业有限责任公司生产的裕满分·草本露酒（抽样单编号：GJC25000000361331611ZX，规格型号：100ml×5瓶/盒，36%vol，生产日期:2025年9月10日），酒精度项目不符合产品明示质量要求、GB/T 27588-2011《露酒》要求。
+
+　　（二）2026年6月5日，深圳市市场监督管理局福田监管局向当事企业深圳睿文大健康投资有限公司送达不合格报告并开展现场检查。深圳睿文大健康投资有限公司共委托清远市豪久药业有限责任公司生产该批次产品120盒，已销售26盒（其中6盒被抽检使用），召回了20盒。清远市豪久药业有限责任公司在法定期限内对该抽检结果提出复检申请，2026年6月25日，广东产品质量监督检验研究院出具了复检报告（报告编号：SP2623162），结论为复检不合格。深圳市市场监督管理局福田监管局已责令深圳睿文大健康投资有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GJC25000000361331611ZX,,,深圳睿文大健康投资有限公司委托,,,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12909196-5,深圳市爱信诚餐饮管理有限公司,Manufacturer,DL可可椰椰魔方生酮吐司,GJC25000000361331725ZX,,Risk control,2026-07-24,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12909196.html,data/raw/multisource/disposal_12909196.html,"二、深圳市爱信诚餐饮管理有限公司委托生产并销售的DL可可椰椰魔方生酮吐司
+
+　　（一）国家市场监督管理总局委托厦门海关技术中心抽检的深圳市爱信诚餐饮管理有限公司委托生产并销售的DL可可椰椰魔方生酮吐司（抽样单编号：GJC25000000361331725ZX，规格型号：470g/盒，生产日期：2026年5月14日，标称生产企业名称：深圳市爱信诚餐饮管理有限公司宝安分公司），诱惑红项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求,菌落总数项目不符合GB 7099-2015《食品安全国家标准 糕点、面包》要求。
+
+　　（二）2026年6月3日，深圳市市场监督管理局福田监管局前往当事企业深圳市爱信诚餐饮管理有限公司送不合格报告并开展现场检查。经核实，深圳市爱信诚餐饮管理有限公司不在其注册地址实际经营，且无法联系。根据《企业经营异常名录管理暂行办法》第四条第（四）项的规定，深圳市市场监督管理局福田监管局已将该企业载入企业经营异常名录，并依法对其立案调查，目前该案件正在办理中。",GJC25000000361331725ZX,,,深圳市爱信诚餐饮管理有限公司,2,SZD-7d65ce9926b055a0fb8e,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12909196-7,深圳市润控食品有限公司委托,Manufacturer,三文鱼切片,GBJ25000000004532553ZX,,Risk control,2026-07-24,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12909196.html,data/raw/multisource/disposal_12909196.html,"三、深圳市润控食品有限公司委托生产的三文鱼切片
+
+　　（一）国家市场监督管理总局委托广东省科学院生物与医学工程研究所抽检的深圳市润控食品有限公司委托润控食品供应链（广东）有限公司生产的三文鱼切片〔抽样单编号：GBJ25000000004532553ZX，规格型号：89克（含调味包9克）/盒，生产日期：2026年5月6日〕，大肠菌群项目不符合GB 10136-2015《食品安全国家标准 动物性水产制品》要求。
+
+　　（二）2026年6月3日，深圳市市场监督管理局罗湖监管局向当事企业深圳市润控食品有限公司送达不合格报告并开展现场检查。深圳市润控食品有限公司共委托润控食品供应链（广东）有限公司生产该批次产品238盒（其中6盒用于出厂自检及留样），实际收货232盒，已全部售出，已按要求启动召回程序。深圳市市场监督管理局罗湖监管局已责令深圳市润控食品有限公司进行整改，并依法对该企业立案调查。目前该案件正在办理中。",GBJ25000000004532553ZX,,,深圳市润控食品有限公司委托,,,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12909196-9,深圳市乐落食食品有限公司,Seller / operator,客家腐竹,GJC25000000002961884ZX,,Risk control,2026-07-24,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12909196.html,data/raw/multisource/disposal_12909196.html,"四、深圳市乐落食食品有限公司销售的客家腐竹
+
+　　（一）国家市场监督管理总局委托福建省产品质量检验研究院抽检的深圳市乐落食食品有限公司销售的客家腐竹（抽样单编号：GJC25000000002961884ZX，规格型号：280克/袋，生产日期：2026年3月26日，标称生产企业名称：平远县老四豆制品厂），蛋白质项目不符合GB/T 22106-2008《非发酵豆制品》要求。
+
+　　（二）2026年6月3日，深圳市市场监督管理局南山监管局向当事企业深圳市乐落食食品有限公司送达不合格报告并开展现场检查。深圳市乐落食食品有限公司共购进该批次产品25袋，已销售13袋（12袋被抽检使用），剩余12袋已全部退回生产厂家。深圳市乐落食食品有限公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局南山监管局已责令深圳市乐落食食品有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GJC25000000002961884ZX,,,深圳市乐落食食品有限公司,1,SZD-1a7901fb8425bb8804e0,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12909196-11,深圳爱吃素贸易有限公司,Seller / operator,素牛肉干（大豆制品）,GBJ26000000004630923ZX,,Risk control,2026-07-24,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12909196.html,data/raw/multisource/disposal_12909196.html,"五、深圳爱吃素贸易有限公司销售的素牛肉干（大豆制品）
+
+　　（一）国家市场监督管理总局委托黑龙江省质量监督检测研究院抽检的深圳爱吃素贸易有限公司销售的素牛肉干（大豆制品）（抽样单编号：GBJ26000000004630923ZX，规格型号：300g/袋，生产日期：2026年2月25日，标称生产企业名称：昌德珍实业有限公司），日落黄项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）2026年6月8日，深圳市市场监督管理局南山监管局向当事企业深圳爱吃素贸易有限公司送达不合格报告并开展现场检查。深圳爱吃素贸易有限公司共购进该批次产品18袋，已全部售出，已按要求启动召回程序。委托生产者泉州市裕凯进出口贸易有限公司在法定期限内提出了假冒异议申请，目前该异议正在办理中。深圳市市场监督管理局南山监管局已责令深圳爱吃素贸易有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GBJ26000000004630923ZX,,,深圳爱吃素贸易有限公司,1,SZD-c5523b4a18a14831247f,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12892629-3,微信平台“鑫山农果园食品特产店”,Seller / operator,沙果干,,,Risk control,2026-07-15,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12892629.html,data/raw/multisource/disposal_12892629.html,"一、微信平台“鑫山农果园食品特产店”销售的沙果干
+
+　　微信平台店铺“鑫山农果园食品特产店”（视频号“开口杏仁原产地”）销售的沙果干（标称生产企业为阳高县永辉食品有限公司），山梨酸及其钾盐（以山梨酸计）不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为阳高县永辉食品有限公司，注册地址为阳高县东小村镇神泉堡村东堡五排9号。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“鑫山农果园食品特产店”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12892629-5,微信平台“比奇宝食品”,Seller / operator,甘草橄榄,,,Risk control,2026-07-15,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12892629.html,data/raw/multisource/disposal_12892629.html,"二、微信平台“比奇宝食品”销售的甘草橄榄
+
+　　微信平台店铺“比奇宝食品”（视频号“零食饮料批发一流芳”）销售的甘草橄榄（标称生产企业为广东遇果食品有限公司），二氧化硫残留量、乙二胺四乙酸二钠不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为揭西县棉湖镇烘咖餐饮店（个体工商户），注册地址为广东省揭西县棉湖镇方围社区十八弯37号。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。
+
+　　不合格食品标称生产者广东遇果食品有限公司在法定期限内提出了假冒异议申请，目前异议正在办理中。不合格食品经营者揭西县棉湖镇烘咖餐饮店（个体工商户）已由所在地揭西县市场监督管理局开展调查。",,,,微信平台“比奇宝食品”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12883572-3,微信平台“内蒙古优质特产”,Seller / operator,葵花籽（原味）,,,Risk control,2026-07-08,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12883572.html,data/raw/multisource/disposal_12883572.html,"一、微信平台“内蒙古优质特产”销售的葵花籽（原味）
+
+　　微信平台店铺“内蒙古优质特产”（视频号“半亩老农-久米”）销售的葵花籽（原味）（标称生产企业为巴彦淖尔市燕隆食品有限公司），过氧化值（以脂肪计）不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为巴彦淖尔经济技术开发区盛元食品加工厂，注册地址为内蒙古自治区巴彦淖尔市经济开发区八一乡临五路兴丽饭店西100米路南。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“内蒙古优质特产”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12883572-5,微信平台“小玲家的茶”,Seller / operator,金骏眉（茶叶）,,,Risk control,2026-07-08,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12883572.html,data/raw/multisource/disposal_12883572.html,"二、微信平台“小玲家的茶”销售的金骏眉（茶叶）
+
+　　微信平台店铺“小玲家的茶”（视频号“红茶老茶馆”）销售的金骏眉（茶叶）（标称生产企业为武夷山贵春茶业有限公司），柠檬黄不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为临沂市兰山区回味茶业行（个体工商户），注册地址为山东省临沂市兰山区兰山街道澳龙国际物流城A2区6号楼A2-6121（市场内部编号：澳龙国际物流城A2区6号楼208）。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。
+
+　　不合格食品标称生产者武夷山贵春茶业有限公司在法定期限内提出了假冒异议申请，目前异议正在办理中。不合格食品经营者临沂市兰山区回味茶业行（个体工商户）已由所在地临沂市兰山区市场监督管理局开展调查。",,,,微信平台“小玲家的茶”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12883572-7,微信平台“福禄娃休闲零食”,Seller / operator,就是一根筋（调味面制品）,,,Risk control,2026-07-08,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12883572.html,data/raw/multisource/disposal_12883572.html,"三、微信平台“福禄娃休闲零食”销售的就是一根筋（调味面制品）
+
+　　微信平台店铺“福禄娃休闲零食”（视频号“中国广电好物严选官方账号”）销售的就是一根筋（调味面制品）（标称生产企业为驻马店市华沣食品有限公司），甜蜜素（以环己基氨基磺酸计）不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为河南羊羊羊网络科技有限公司，注册地址为河南省郑州市惠济区新城街道木马东街睿谷创新中心二区3号楼11楼1105室。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。
+
+　　不合格食品标称生产者驻马店市华沣食品有限公司在法定期限内提出了检验结果异议申请。2026年6月29日，河南省市场监督管理局对该申请作出异议不认可。不合格食品经营者河南羊羊羊网络科技有限公司已由所在地郑州市惠济区市场监督管理局开展调查。",,,,微信平台“福禄娃休闲零食”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12834669-3,深圳市拓界源商贸有限公司,Seller / operator,益生菌高钙驼乳营养粉（方便食品冲调类）,GJC25000000001532498ZX,深市监华处罚〔2026〕大浪118号,Disposal / follow-up,2026-06-10,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12834669.html,data/raw/multisource/disposal_12834669.html,"一、深圳市拓界源商贸有限公司销售的益生菌高钙驼乳营养粉（方便食品冲调类）
+
+　　（一）国家市场监督管理总局委托中国检验检疫科学研究院综合检测中心抽检的由深圳市拓界源商贸有限公司销售的益生菌高钙驼乳营养粉（方便食品冲调类）（抽样单编号：GJC25000000001532498ZX，规格型号：1千克/罐，生产日期：2025年11月29日，标称生产企业名称：河南省臻品优膳配方食品有限公司），钙项目不符合GB 28050-2011《食品安全国家标准 预包装食品营养标签通则》、产品标签明示要求。
+
+　　（二）经查明，深圳市拓界源商贸有限公司销售不符合食品安全国家标准及产品标签明示要求的产品、未充分履行进货查验义务以及未办理仅销售预包装食品备案的行为，违反了《中华人民共和国食品安全法》第七十一条第一款、第三款和第五十三条第一款以及《食品经营许可和备案管理办法》第五条的规定，依据《中华人民共和国食品安全法》第一百二十五条第一款第（二）项、第一百二十六条第一款第（三）项、《食品经营许可和备案管理办法》第五十九条以及《中华人民共和国行政处罚法》第五条第二款、第六条、第三十二条第（一）项的规定，深圳市市场监督管理局龙华监管局责令深圳市拓界源商贸有限公司立即改正违法行为并处以下行政处罚：1.警告；2.没收违法所得人民币439元；3.罚款人民币500元；4.对深圳市拓界源商贸有限公司食品安全第一责任人处罚款金额百分之十，即人民币50元罚款（行政处罚决定书编号：深市监华处罚〔2026〕大浪118号）。",GJC25000000001532498ZX,,,深圳市拓界源商贸有限公司,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12780185-3,深圳市微晶中美工贸有限公司,Seller / operator,胶原蛋白益生元压片糖果,GJC25000000005134892ZX,深市监坪处罚〔2026〕龙田34号,Disposal / follow-up,2026-05-14,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12780185.html,data/raw/multisource/disposal_12780185.html,"一、深圳市微晶中美工贸有限公司销售的胶原蛋白益生元压片糖果
+
+　　（一）国家市场监督管理总局委托宁波海关技术中心抽检的深圳市微晶中美工贸有限公司销售的胶原蛋白益生元压片糖果〔抽样单编号：GJC25000000005134892ZX，规格型号：36克（0.6克×60片）/盒，生产日期：2025年10月3日，标称生产企业名称：好棣（山东）生物科技有限公司〕，脂肪项目不符合GB 28050-2011《食品安全国家标准 预包装食品营养标签通则》和产品明示质量要求。
+
+　　（二）经查明，深圳市微晶中美工贸有限公司未履行进货查验义务和经营标签虚假声称的食品的违法行为，违反了《中华人民共和国食品安全法》第五十三条第一款、第七十一条第一款的规定。依据《中华人民共和国食品安全法》第一百二十五条第一款第二项、第一百二十六条第一款第三项的规定，深圳市市场监督管理局坪山监管局责令深圳市微晶中美工贸有限公司立即改正违法行为并处以下行政处罚：1.警告；2.没收违法所得人民币995.57元；3.罚款人民币5000元；4.对深圳市微晶中美工贸有限公司第一责任人处罚款金额百分之十，即人民币500元罚款（行政处罚决定书编号：深市监坪处罚〔2026〕龙田34号）。",GJC25000000005134892ZX,,,深圳市微晶中美工贸有限公司,3,SZD-d6fd3d7defaaeed5bbb2,,Ambiguous name; review required,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12752267-3,深圳市龙华区杰瑞百货商店（个体工商户）,Seller / operator,抹茶粉,GJC25000000004035287ZX,,Disposal / follow-up,2026-04-24,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12752267.html,data/raw/multisource/disposal_12752267.html,"一、深圳市龙华区杰瑞百货商店（个体工商户）销售的抹茶粉
+
+　　（一）国家市场监督管理总局委托成都市食品检验研究院抽检的深圳市龙华区杰瑞百货商店（个体工商户）销售的抹茶粉〔抽样单编号：GJC25000000004035287ZX，规格型号：60g（3g×20袋）/盒，生产日期：2025年6月26日，标称生产企业名称：南阳力诺药业有限公司〕，铅(以Pb计)项目不符合GB 2762-2022《食品安全国家标准 食品中污染物限量》要求。
+
+　　（二）经查明，深圳市龙华区杰瑞百货商店（个体工商户）销售不合格食品的行为，违反了《中华人民共和国食品安全法》第三十四条第（二）项的规定。鉴于当事人履行了进货查验等义务，依据《中华人民共和国食品安全法》第一百三十六条以及《中华人民共和国行政处罚法》第三十三条第三款的规定，深圳市市场监督管理局龙华监管局对深圳市龙华区杰瑞百货商店（个体工商户）免予行政处罚，进行以下教育：1.进一步增强食品安全主体责任意识，严格落实进货查验记录制度，对供货商资质及产品合格证明文件进行更严格的审核；2.及时向供货商反馈存在的问题，采取措施杜绝问题的再次发生（不予行政处罚决定书编号：深市监华不罚〔2026〕大浪11号）。",GJC25000000004035287ZX,,,深圳市龙华区杰瑞百货商店(个体工商户),1,SZD-d41641d0408ebee6a09a,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12739180-3,深圳市龙岗区臻寰商贸店,Seller / operator,分离乳清蛋白粉,GBJ26000000004630031ZX,深市监龙处罚〔2026〕龙城39号,Disposal / follow-up,2026-04-16,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12739180.html,data/raw/multisource/disposal_12739180.html,"一、深圳市龙岗区臻寰商贸店销售的分离乳清蛋白粉
+
+　　（一）国家市场监督管理总局委托黑龙江省质量监督检测研究院抽检的深圳市龙岗区臻寰商贸店销售的分离乳清蛋白粉〔抽样单编号：GBJ26000000004630031ZX，规格型号：500g（20g×25袋）/罐，生产日期：2025年11月27日，标称生产企业名称：安徽初乳有机食品研发有限公司〕，钠项目不符合GB 13432-2013《食品安全国家标准 预包装特殊膳食用食品标签》、产品明示要求。
+
+　　（二）经查明，深圳市龙岗区臻寰商贸店销售不合格食品的行为，违反了《中华人民共和国食品安全法》第七十一条第一款的规定。依据《中华人民共和国食品安全法》第一百二十五条第一款第（二）项和《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第一款、第三十二条第（一）项的规定，深圳市市场监督管理局龙岗监管局责令深圳市龙岗区臻寰商贸店立即改正违法行为并处以下行政处罚：1.没收违法所得人民币2760.80元；2.罚款人民币500元(行政处罚决定书编号：深市监龙处罚〔2026〕龙城39号）。",GBJ26000000004630031ZX,,,深圳市龙岗区臻寰商贸店,1,SZD-9b9c25345db856aa9e44,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12680580-3,深圳市龙岗区臻寰商贸店,Seller / operator,分离乳清蛋白粉,GBJ26000000004630031ZX,,Risk control,2026-03-12,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12680580.html,data/raw/multisource/disposal_12680580.html,"一、深圳市龙岗区臻寰商贸店销售的分离乳清蛋白粉
+
+　　（一）国家市场监督管理总局委托黑龙江省质量监督检测研究院抽检的深圳市龙岗区臻寰商贸店销售的分离乳清蛋白粉〔抽样单编号：GBJ26000000004630031ZX，规格型号：500g（20g×25袋）/罐，生产日期：2025年11月27日，标称生产企业名称：安徽初乳有机食品研发有限公司〕，钠项目不符合GB 13432-2013《食品安全国家标准 预包装特殊膳食用食品标签》、产品明示要求。
+
+　　（二）2026年1月20日，深圳市市场监督管理局龙岗监管局向当事企业深圳市龙岗区臻寰商贸店送达不合格报告并开展现场检查。深圳市龙岗区臻寰商贸店从生产企业安徽初乳有机食品研发有限公司共购进该批次不合格产品28罐，已全部销售，已按要求启动召回程序。深圳市龙岗区臻寰商贸店在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局龙岗监管局已责令深圳市龙岗区臻寰商贸店进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GBJ26000000004630031ZX,,,深圳市龙岗区臻寰商贸店,1,SZD-9b9c25345db856aa9e44,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12680580-5,深圳市拓界源商贸有限公司,Seller / operator,益生菌高钙驼乳营养粉（方便食品冲调类）,GJC25000000001532498ZX,,Risk control,2026-03-12,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12680580.html,data/raw/multisource/disposal_12680580.html,"二、深圳市拓界源商贸有限公司销售的益生菌高钙驼乳营养粉（方便食品冲调类）
+
+　　（一）国家市场监督管理总局委托中国检验检疫科学研究院综合检测中心抽检的深圳市拓界源商贸有限公司销售的益生菌高钙驼乳营养粉（方便食品冲调类）（抽样单编号：GJC25000000001532498ZX，规格型号：1千克/罐，生产日期：2025年11月29日，标称生产企业名称：河南省臻品优膳配方食品有限公司），钙项目不符合GB 28050-2011《食品安全国家标准 预包装食品营养标签通则》、产品标签明示要求。
+
+　　（二）2026年1月29日，深圳市市场监督管理局龙华监管局向当事企业深圳市拓界源商贸有限公司送达不合格报告并开展现场检查。深圳市拓界源商贸有限公司从生产企业河南省臻品优膳配方食品有限公司共购进该批次不合格产品20罐，已全部销售,已按要求启动召回程序。深圳市拓界源商贸有限公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局龙华监管局已责令深圳市拓界源商贸有限公司进行整改，并依法对该企业立案调查。目前该案件正在办理中。",GJC25000000001532498ZX,,,深圳市拓界源商贸有限公司,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12680580-7,深圳市微晶中美工贸有限公司,Seller / operator,胶原蛋白益生元压片糖果,GJC25000000005134892ZX,,Risk control,2026-03-12,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12680580.html,data/raw/multisource/disposal_12680580.html,"三、深圳市微晶中美工贸有限公司销售的胶原蛋白益生元压片糖果
+
+　　（一）国家市场监督管理总局委托宁波海关技术中心抽检的深圳市微晶中美工贸有限公司销售的胶原蛋白益生元压片糖果〔抽样单编号：GJC25000000005134892ZX，规格型号：36克（0.6克×60片）/盒，生产日期：2025年10月3日，标称生产企业名称：好棣（山东）生物科技有限公司〕，脂肪项目不符合GB 28050-2011《食品安全国家标准 预包装食品营养标签通则》、产品明示质量要求。
+
+　　（二）2026年1月26日，深圳市市场监督管理局坪山监管局向当事企业深圳市微晶中美工贸有限公司送达不合格报告并开展现场检查。深圳市微晶中美工贸有限公司从生产企业好棣（山东）生物科技有限公司共购进该批次不合格产品69盒，已全部销售，已按要求启动召回程序。生产企业好棣（山东）生物科技有限公司在法定期限内对该抽检结果提出复检申请，目前正在受理中。深圳市市场监督管理局坪山监管局已责令深圳市微晶中美工贸有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GJC25000000005134892ZX,,,深圳市微晶中美工贸有限公司,3,SZD-d6fd3d7defaaeed5bbb2,,Ambiguous name; review required,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12680579-3,深圳前海北辰恒星供应链管理有限公司委托,Manufacturer,冻干水果酸奶溶豆水果原味（活力小溶豆）（方便食品）,GJC25000000001945733ZX,深市监南处罚〔2026〕招商14号,Disposal / follow-up,2026-03-12,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12680579.html,data/raw/multisource/disposal_12680579.html,"一、深圳前海北辰恒星供应链管理有限公司委托生产的冻干水果酸奶溶豆水果原味（活力小溶豆）（方便食品）
+
+　　（一）国家市场监督管理总局委托河北省食品检验研究院抽检的深圳前海北辰恒星供应链管理有限公司委托生产的冻干水果酸奶溶豆水果原味（活力小溶豆）（方便食品）〔抽样单编号：GJC25000000001945733ZX，规格型号：18g（4.5g×4）/盒，生产日期：2025年7月20日，标称生产企业名称：日照长荣生物科技有限公司〕，铅(以Pb计)项目不符合Q/CR 0005S-2024《其他方便食品》要求。
+
+　　（二）经查明，深圳前海北辰恒星供应链管理有限公司生产不合格食品的行为，违反了《深圳经济特区产品质量管理条例》第二十一条第（三）项、第二十三条第（二）款第八项的规定。依据《深圳经济特区产品质量管理条例》第五十七条的规定，深圳市市场监督管理局南山监管局责令深圳前海北辰恒星供应链管理有限公司立即改正违法行为并处以下行政处罚：1.没收违法所得人民币980.88元；2.罚款人民币28461.6元（行政处罚决定书编号：深市监南处罚〔2026〕招商14号）。",GJC25000000001945733ZX,,,深圳前海北辰恒星供应链管理有限公司委托,,,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12638350-3,深圳市龙华区杰瑞百货商店（个体工商户）,Seller / operator,抹茶粉,GJC25000000004035287ZX,,Risk control,2026-02-09,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12638350.html,data/raw/multisource/disposal_12638350.html,"一、深圳市龙华区杰瑞百货商店（个体工商户）销售的抹茶粉
+
+　　（一）国家市场监督管理总局委托成都市食品检验研究院抽检的深圳市龙华区杰瑞百货商店（个体工商户）销售的抹茶粉（抽样单编号：GJC25000000004035287ZX，规格型号：60g（3g×20袋）/盒，生产日期：2025年6月26日，标称生产企业名称：南阳力诺药业有限公司，铅（以Pb计）项目不符合GB 2762-2022《食品安全国家标准 食品中污染物限量》要求。
+
+　　（二）2025年12月25日，深圳市市场监督管理局龙华监管局向当事企业深圳市龙华区杰瑞百货商店（个体工商户）送达不合格报告并开展现场检查。深圳市龙华区杰瑞百货商店（个体工商户）共购进该批次不合格产品10盒，已全部被抽检使用。生产企业南阳力诺药业有限公司在法定期限内对该抽检结果提出复检申请，2026年1月15日，中国检验检疫科学研究院综合检测中心出具了复检报告（报告编号：CAIQR0026000001001）,结论为复检不合格。深圳市市场监督管理局龙华监管局已责令深圳市龙华区杰瑞百货商店（个体工商户）进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GJC25000000004035287ZX,,,深圳市龙华区杰瑞百货商店(个体工商户),1,SZD-d41641d0408ebee6a09a,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12626083-3,深圳昕尔晟商贸有限公司,Seller / operator,麻油味海蜇,GBJ25000000361331035ZX,深市监南处罚〔2025〕南头244号,Disposal / follow-up,2026-01-30,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12626083.html,data/raw/multisource/disposal_12626083.html,"一、深圳昕尔晟商贸有限公司销售的麻油味海蜇
+
+　　（一）国家市场监督管理总局委托厦门海关技术中心抽检的深圳昕尔晟商贸有限公司销售的麻油味海蜇（抽样单编号：GBJ25000000361331035ZX，规格型号：150克/袋，生产日期：2025年5月16日，标称生产企业名称：江门市丰正食品有限公司），铝的残留量(以即食海蜇中Al计)项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳昕尔晟商贸有限公司销售不合格食品的行为，违反了《中华人民共和国食品安全法》第三十四条第（四）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项、《深圳经济特区食品安全监督条例》第一百一十五条及《中华人民共和国行政处罚法》第五条第二款、第六条的规定，深圳市市场监督管理局南山监管局责令深圳昕尔晟商贸有限公司立即改正违法行为并处以下行政处罚：1.没收违法所得人民币112元；2.罚款人民币500元；3.对深圳昕尔晟商贸有限公司食品安全第一责任人处罚款金额百分之十，即人民币50元罚款（行政处罚决定书编号：深市监南处罚〔2025〕南头244号）。",GBJ25000000361331035ZX,,,深圳昕尔晟商贸有限公司,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12626083-5,微信平台“智哆兔小店”（视频号“圆梦之星严选”）,Seller / operator,椰子水,,,Disposal / follow-up,2026-01-30,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12626083.html,data/raw/multisource/disposal_12626083.html,"二、微信平台“智哆兔小店”（视频号“圆梦之星严选”）经营的椰子水
+
+　　微信平台“智哆兔小店”（视频号“圆梦之星严选”）经营的椰子水，山梨酸及其钾盐(以山梨酸计)、安赛蜜、甜蜜素(以环己基氨基磺酸计)不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“智哆兔小店”(视频号“圆梦之星严选”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12626083-7,微信平台“匠香醇酒业”（视频号“辉煌酒厂开业啦”）,Seller / operator,宜宾印象酒,,,Disposal / follow-up,2026-01-30,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12626083.html,data/raw/multisource/disposal_12626083.html,"三、微信平台“匠香醇酒业”（视频号“辉煌酒厂开业啦”）经营的宜宾印象酒
+
+　　微信平台“匠香醇酒业”（视频号“辉煌酒厂开业啦”）经营的宜宾印象酒，酒精度、总酯、己酸乙酯不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“匠香醇酒业”(视频号“辉煌酒厂开业啦”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12614695-3,微信平台“智哆兔小店”,Seller / operator,椰子水,,,Risk control,2026-01-23,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12614695.html,data/raw/multisource/disposal_12614695.html,"一、微信平台“智哆兔小店”销售的椰子水
+
+　　微信平台店铺“智哆兔小店”(视频号“圆梦之星严选”)销售的椰子水（标称生产企业为安徽琦泉食品有限公司），山梨酸及其钾盐(以山梨酸计)、安赛蜜、甜蜜素(以环己基氨基磺酸计)不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为市中区智哆兔日用百货经营店，注册地址为山东省枣庄市市中齐村镇盛北商贸城B04-19号。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。
+
+　　不合格食品标称生产者安徽琦泉食品有限公司在法定期限内提出了假冒异议申请。2025年12月23日，安徽省市场监督管理局对该申请作出异议认可。不合格食品经营者市中区智哆兔日用百货经营店已由所在地枣庄市市场监督管理局开展调查。",,,,微信平台“智哆兔小店”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12614695-5,深圳昕尔晟商贸有限公司,Seller / operator,麻油味海蜇,GBJ25000000361331035ZX,,Risk control,2026-01-23,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12614695.html,data/raw/multisource/disposal_12614695.html,"二、深圳昕尔晟商贸有限公司销售的麻油味海蜇
+
+　　（一）国家市场监督管理总局委托厦门海关技术中心抽检的深圳昕尔晟商贸有限公司销售的麻油味海蜇（抽样单编号：GBJ25000000361331035ZX，规格型号：150克/袋，生产日期：2025年5月16日，标称生产企业名称：江门市丰正食品有限公司），铝的残留量(以即食海蜇中Al计)项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）2025年10月13日，深圳市市场监督管理局南山监管局向当事企业深圳昕尔晟商贸有限公司送达不合格检验报告并开展现场检查。深圳昕尔晟商贸有限公司购进该批次不合格产品共10袋，已销售10袋，全部被抽检使用。深圳昕尔晟商贸有限公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局南山监管局已责令深圳昕尔晟商贸有限公司进行整改，并依法对该企业立案调查。",GBJ25000000361331035ZX,,,深圳昕尔晟商贸有限公司,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12599808-3,深圳市菓食烘焙食品有限公司,Manufacturer,虎皮蛋糕,GZJ25440300003763691,深市监龙处罚〔2025〕食23 号,Disposal / follow-up,2026-01-13,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12599808.html,data/raw/multisource/disposal_12599808.html,"一、深圳市菓食烘焙食品有限公司生产的虎皮蛋糕
+
+　　（一）国家市场监督管理总局委托深圳市计量质量检测研究院抽检的深圳市菓食烘焙食品有限公司生产的虎皮蛋糕（抽样单编号：GZJ25440300003763691，规格型号：120g/盒，生产日期：2025年6月6日），大肠菌群项目不符合GB 7099-2015《食品安全国家标准 糕点、面包》要求。
+
+　　（二）深圳市市场监督管理局龙岗监管局向当事企业深圳市菓食烘焙食品有限公司送达不合格检验报告并开展现场检查。经查，现场未发现该抽检批次不合格产品库存。深圳市菓食烘焙食品有限公司生产该批次不合格产品360盒，售出350盒，留样5盒（已自行销毁），自检5盒，目前已按要求完成召回工作。深圳市菓食烘焙食品有限公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局龙岗监管局已责令深圳市菓食烘焙食品有限公司进行整改，并依法对该企业立案调查。
+
+　　（三）经查明，深圳市菓食烘焙食品有限公司生产不合格虎皮蛋糕的行为，违反了《中华人民共和国食品安全法》第三十四条第（十三）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第二款、《中华人民共和国行政处罚法》第三十二条第（一）项和《深圳经济特区食品安全监督条例》第一百一十五条的规定，深圳市市场监督管理局龙岗监管局责令其改正违法行为并作出行政处罚（行政处罚决定书编号：深市监龙处罚〔2025〕食23 号）。
+
+　　（四）经排查，该批次产品不合格的主要原因是车间环境管控不严格及从业人员责任意识不足。企业已完成系列整改，包括优化冷加工产品操作环境，健全分区管理、专人负责等防控措施，加强生产全流程管控，完善消毒消杀及设备维护机制，强化从业人员食品安全培训，提升责任意识等。目前，企业整改工作已通过深圳市市场监督管理局龙岗监管局复查验收。",GZJ25440300003763691,,,深圳市菓食烘焙食品有限公司,2,SZD-65edf441f3009b286abc,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12577073-3,深圳市宝安区西乡陈岳州咸什店,Seller / operator,白芷,GBJ25000000602231531ZX,深市监宝处罚〔2025〕西乡178号,Disposal / follow-up,2025-12-30,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12577073.html,data/raw/multisource/disposal_12577073.html,"一、深圳市宝安区西乡陈岳州咸什店销售的白芷
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市宝安区西乡陈岳州咸什店销售的白芷（抽样单编号：GBJ25000000602231531ZX，购进日期：2025年5月6日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市宝安区西乡陈岳州咸什店销售不合格白芷的行为，违反了《中华人民共和国食品安全法》第三十四条第（四）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项和《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第一款、第三十二条第（一）项的规定，深圳市市场监督管理局宝安监管局责令其改正违法行为并处以下行政处罚：1.没收违法所得275元；2.罚款人民币5000元（行政处罚决定书编号：深市监宝处罚〔2025〕西乡178号）。",GBJ25000000602231531ZX,,,深圳市宝安区西乡陈岳州咸什店,1,SZD-9ea28fd81ca32e434e8b,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12577073-5,深圳昊晟天成科技有限公司,Seller / operator,酸枣仁百合茯苓茶,GBJ25000000650230404GZ,深市监宝处罚〔2025〕石岩258号,Disposal / follow-up,2025-12-30,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12577073.html,data/raw/multisource/disposal_12577073.html,"二、深圳昊晟天成科技有限公司销售的酸枣仁百合茯苓茶
+
+　　（一）国家市场监督管理总局委托重庆市食品药品检验检测研究院抽检的深圳昊晟天成科技有限公司销售的酸枣仁百合茯苓茶〔抽样单编号:GBJ25000000650230404GZ，规格型号：150克（5克×30包）/盒，生产日期：2025年6月2日，标称生产企业名称：安徽博瑞堂生物科技有限公司〕，霉菌项目不符合Q/BRT 0003S-2023《代用茶》要求。
+
+　　（二）经查明，深圳昊晟天成科技有限公司销售不合格食品的行为违反了《中华人民共和国食品安全法》第三十四条第（十三）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第二款和《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第一款和第三十二条第（一）项的规定，深圳市市场监督管理局宝安监管局责令其改正违法行为，并处以下行政处罚：1.没收违法所得5.42元；2.罚款人民币2000元（行政处罚决定书编号：深市监宝处罚〔2025〕石岩258号）。",GBJ25000000650230404GZ,,,深圳昊晟天成科技有限公司,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12577073-9,微信平台“佐顿小梦卖场店”（视频号“八大名酒”）,Seller / operator,贵州王子酒（酱香型白酒）,,,Disposal / follow-up,2025-12-30,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12577073.html,data/raw/multisource/disposal_12577073.html,"四、微信平台“佐顿小梦卖场店”（视频号“八大名酒”）经营的贵州王子酒（酱香型白酒）
+
+　　微信平台“佐顿小梦卖场店”（视频号“八大名酒”）经营的贵州王子酒（酱香型白酒），酒精度项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“佐顿小梦卖场店”(视频号“八大名酒”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12577073-11,微信平台“中膳百龄”（视频号“食养生活日记”）,Seller / operator,有机花生油,,,Disposal / follow-up,2025-12-30,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12577073.html,data/raw/multisource/disposal_12577073.html,"五、微信平台“中膳百龄”（视频号“食养生活日记”）经营的有机花生油
+
+　　微信平台“中膳百龄”（视频号“食养生活日记”）经营的有机花生油，酸价(KOH)、亚麻酸(C18:3)、花生一烯酸(C20:1)项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“中膳百龄”(视频号“食养生活日记”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12536263-3,深圳市宝安区绿农蔬蔬菜档,Seller / operator,白芷,GBJ25000000602231529ZX,深市监宝处罚〔2025〕新安149号,Disposal / follow-up,2025-12-08,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12536263.html,data/raw/multisource/disposal_12536263.html,"一、深圳市宝安区绿农蔬蔬菜档销售的白芷
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市宝安区绿农蔬蔬菜档销售的（精选）白芷（抽样单编号:GBJ25000000602231529ZX，购进日期：2025年6月4日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市宝安区绿农蔬蔬菜档销售不合格白芷的行为，违反了《中华人民共和国食品安全法》第三十四条第（四）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项和《中华人民共和国行政处罚法》第五条第二款、第六条和第三十二条第（一）项的规定，深圳市市场监督管理局宝安监管局责令其改正违法行为并处以下行政处罚：1.没收违法所得336元；2.罚款人民币2000元（行政处罚决定书编号：深市监宝处罚〔2025〕新安149号）。",GBJ25000000602231529ZX,,,深圳市宝安区绿农蔬蔬菜档,1,SZD-f59973096dfb231b3caf,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12536263-5,深圳市欧伊俪化妆品有限公司,Seller / operator,益生元西梅纤维果饮,GJC25000000606433354ZX,深市监宝处罚〔2025〕松岗166号,Disposal / follow-up,2025-12-08,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12536263.html,data/raw/multisource/disposal_12536263.html,"二、深圳市欧伊俪化妆品有限公司销售的益生元西梅纤维果饮
+
+　　（一）国家市场监督管理总局委托广州检验检测认证集团有限公司抽检的深圳市欧伊俪化妆品有限公司销售的益生元西梅纤维果饮〔抽样单编号：GJC25000000606433354ZX，规格型号：150mL（30mL× 5袋）/盒，生产日期：2025年5月6日，标称生产企业名称：亳州市强身堂生物科技有限公司〕，安赛蜜项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求,菌落总数项目不符合GB 7101-2022《食品安全国家标准 饮料》要求。
+
+　　（二）经查明，深圳市欧伊俪化妆品有限公司销售不合格食品的行为，违反了《中华人民共和国食品安全法》第三十四条第（四）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项，《中华人民共和国行政处罚法》第三十二条第（一）项和《深圳经济特区食品安全监督条例》第一百一十五条的规定，深圳市市场监督管理局宝安监管局对其作出如下行政处罚：1.没收违法所得53.25元；2.罚款人民币2000元；3.对深圳市欧伊俪化妆品有限公司食品安全第一责任人罚款人民币200元（行政处罚决定书编号：深市监宝处罚〔2025〕松岗166号）。",GJC25000000606433354ZX,,,深圳市欧伊俪化妆品有限公司,1,SZD-a38033553386e7f2ed60,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12536263-7,深圳市宝安区航城街道曹雄郎蔬菜档,Seller / operator,白芷,GBJ25000000602231532ZX,深市监宝处罚〔2025〕航城113号,Disposal / follow-up,2025-12-08,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12536263.html,data/raw/multisource/disposal_12536263.html,"三、深圳市宝安区航城街道曹雄郎蔬菜档销售的白芷
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市宝安区航城街道曹雄郎蔬菜档销售的干货白芷（抽样单编号：GBJ25000000602231532ZX，购进日期：2025年6月8日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市宝安区航城街道曹雄郎蔬菜档销售不合格白芷的行为，违反了《中华人民共和国食品安全法》第三十四条第（四）项的规定。依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项和《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第一款、第三十二条第（一）项的规定，深圳市市场监督管理局宝安监管局责令其改正违法行为并处以下行政处罚：1.没收违法所得85.5元；2.罚款人民币2000元（行政处罚决定书编号：深市监宝处罚〔2025〕航城113号）。",GBJ25000000602231532ZX,,,深圳市宝安区航城街道曹雄郎蔬菜档,1,SZD-c1fcbe91f9cf7d33d3d8,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12523216-3,深圳市南山区明利源食品店,Seller / operator,奇多牌火辣味脆玉米泡芙条,GJC25000000005100056ZX,深市监南处罚〔2025〕蛇口74号,Disposal / follow-up,2025-11-28,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12523216.html,data/raw/multisource/disposal_12523216.html,"一、深圳市南山区明利源食品店销售的奇多牌火辣味脆玉米泡芙条
+
+　　（一）国家市场监督管理总局委托宁波海关技术中心抽检的深圳市南山区明利源食品店销售的奇多牌火辣味脆玉米泡芙条（抽样单编号：GJC25000000005100056ZX，规格型号：99.2克/袋，生产日期：2025年4月30日，标称原产国：美国），诱惑红项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市南山区明利源食品店销售超限量使用食品添加剂的食品、未充分履行进货查验义务、销售标签不符合规定的预包装食品以及无合法来源的进口食品的行为，违反了《中华人民共和国食品安全法》第三十四条第（四）项、第五十三条、第七十一条第一款和《广东省反走私综合治理条例》第四十六条的规定。依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项、第一百二十五条第（二）项、第一百二十六条第一款第（三）项，《广东省反走私综合治理条例》第四十二条第一款，《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第一款、第二十九条的规定，深圳市市场监督管理局南山监管局责令深圳市南山区明利源食品店立即改正违法行为并处以下行政处罚：1.警告；2.没收违法所得人民币300.3元;3.罚款人民币500元（行政处罚决定书编号：深市监南处罚〔2025〕蛇口74号）。",GJC25000000005100056ZX,,,深圳市南山区明利源食品店,2,SZD-857175fb8aae7866adad,,Ambiguous name; review required,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12523216-5,深圳市罗湖区笋岗街道恋恋干货补品行,Seller / operator,白芷,GBJ25000000602231523ZX,,Disposal / follow-up,2025-11-28,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12523216.html,data/raw/multisource/disposal_12523216.html,"二、深圳市罗湖区笋岗街道恋恋干货补品行销售的白芷
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市罗湖区笋岗街道恋恋干货补品行销售的白芷 白芷50克（抽样单编号：GBJ25000000602231523ZX，购进日期：2025年6月15日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市罗湖区笋岗街道恋恋干货补品行销售不合格白芷的行为，违反了《食用农产品市场销售质量安全监督管理办法》第十五条第一款和《中华人民共和国食品安全法》第三十四条第（二）项的规定。依据《食用农产品市场销售质量安全监督管理办法》第四十八条以及《中华人民共和国行政处罚法》第三十三条第三款的规定，深圳市市场监督管理局罗湖监管局对深圳市罗湖区笋岗街道恋恋干货补品行免予行政处罚，进行以下教育：1.加强对《中华人民共和国食品安全法》等法律法规学习，做到知法守法；2.加强落实食品安全主体责任，继续履行好法律规定的索证索票和进货查验等义务；3.汲取本次抽检不合格事件的经验教训，查缺补漏，避免再次发生同类事件（不予行政处罚决定书编号：深市监罗不罚〔2025〕笋岗18号）。",GBJ25000000602231523ZX,,,深圳市罗湖区笋岗街道恋恋干货补品行,2,SZD-967617a9b5f346e7ac0b,,Ambiguous name; review required,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12523216-7,微信平台“亿味康工厂店”（视频号“亿味康源头工厂”）,Seller / operator,鲜灵芝精粹液,,,Disposal / follow-up,2025-11-28,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12523216.html,data/raw/multisource/disposal_12523216.html,"三、微信平台“亿味康工厂店”（视频号“亿味康源头工厂”）经营的鲜灵芝精粹液
+
+　　微信平台“亿味康工厂店”（视频号“亿味康源头工厂”）经营的鲜灵芝精粹液，苋菜红、日落黄项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“亿味康工厂店”(视频号“亿味康源头工厂”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12523216-11,深圳市罗湖区范陈记蔬菜店（个体工商户）,Seller / operator,白芷,GBJ25000000602231521ZX,,Disposal / follow-up,2025-11-28,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12523216.html,data/raw/multisource/disposal_12523216.html,"五、深圳市罗湖区范陈记蔬菜店（个体工商户）销售的白芷
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市罗湖区范陈记蔬菜店（个体工商户）销售的（精选）白芷片大料约50g（白芷）（抽样单编号：GBJ25000000602231521ZX，购进日期：2025年6月18日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市罗湖区范陈记蔬菜店（个体工商户）销售不合格白芷的行为，违反了《食用农产品市场销售质量安全监督管理办法》第十五条第一款、第四十二条和《中华人民共和国食品安全法》第三十四条第一款第一项的规定。依据《食用农产品市场销售质量安全监督管理办法》第四十八条以及《中华人民共和国行政处罚法》第三十三条的规定，深圳市市场监督管理局罗湖监管局对深圳市罗湖区范陈记蔬菜店（个体工商户）免于处罚，进行以下教育：务必严格落实索票索证义务，不得销售不合格产品（不予行政处罚决定书编号：深市监罗不罚〔2025〕东门24号）。",GBJ25000000602231521ZX,,,深圳市罗湖区范陈记蔬菜店(个体工商户),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12523215-3,微信平台“匠香醇酒业”,Seller / operator,宜宾印象酒,,,Risk control,2025-11-28,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12523215.html,data/raw/multisource/disposal_12523215.html,"一、微信平台“匠香醇酒业”销售的宜宾印象酒
+
+　　微信平台“匠香醇酒业”(视频号“辉煌酒厂开业啦”)销售的宜宾印象酒（标称生产企业为宿迁市蕴蓝酒业有限公司），酒精度、总酯、己酸乙酯不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为宿迁匠香醇酒业有限公司，注册地址为江苏省宿迁市洋河新区洋河镇大圩居委会七组110号。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。
+
+　　不合格食品标称生产者宿迁市蕴蓝酒业有限公司在法定期限内提出了假冒异议申请，目前异议正在办理中。不合格食品经营者宿迁匠香醇酒业有限公司已由所在地宿迁市洋河新区市场监督管理局开展调查。",,,,微信平台“匠香醇酒业”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12502553-3,深圳市罗湖区振业综合市场方记粮油店,Seller / operator,白芷,GBJ25000000602231536ZX,,Disposal / follow-up,2025-11-18,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12502553.html,data/raw/multisource/disposal_12502553.html,"一、深圳市罗湖区振业综合市场方记粮油店销售的白芷
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市罗湖区振业综合市场方记粮油店销售的白芷100g（白芷）（抽样单编号：GBJ25000000602231536ZX，购进日期：2024年3月17日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市罗湖区振业综合市场方记粮油店销售不合格白芷的行为，违反了《食用农产品市场销售质量安全监督管理办法》第十五条第一款、《中华人民共和国食品安全法》第三十四条第（四）项的规定。鉴于当事人履行了进货查验等义务，依据《中华人民共和国食品安全法》第一百三十六条以及《中华人民共和国行政处罚法》第三十三条第三款的规定，深圳市市场监督管理局罗湖监管局对深圳市罗湖区振业综合市场方记粮油店免予行政处罚，进行以下教育：1.加强对《中华人民共和国食品安全法》等法律法规学习，做到知法守法；2.加强落实食品安全主体责任，继续履行好法律规定的索证索票和进货查验等义务；3.汲取本次抽检不合格事件的经验教训，查缺补漏，避免再次发生同类事件（不予行政处罚决定书编号：深市监罗不罚〔2025〕桂园20号）。",GBJ25000000602231536ZX,,,深圳市罗湖区振业综合市场方记粮油店,2,SZD-a3319b108741c4b558b6,,Ambiguous name; review required,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12502553-9,微信平台“周到哥食品”（视频号“子涵瘦饱饱”）,Seller / operator,去皮去核枣,,,Disposal / follow-up,2025-11-18,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12502553.html,data/raw/multisource/disposal_12502553.html,"四、微信平台“周到哥食品”（视频号“子涵瘦饱饱”）经营的去皮去核枣
+
+　　微信平台“周到哥食品”（视频号“子涵瘦饱饱”）经营的去皮去核枣，山梨酸及其钾盐(以山梨酸计)项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“周到哥食品”(视频号“子涵瘦饱饱”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12502553-11,微信平台“农家手工坊”（视频号“小荷家藕粉”）,Seller / operator,纯藕粉,,,Disposal / follow-up,2025-11-18,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12502553.html,data/raw/multisource/disposal_12502553.html,"五、微信平台“农家手工坊”（视频号“小荷家藕粉”）经营的纯藕粉
+
+　　微信平台“农家手工坊”（视频号“小荷家藕粉”）经营的纯藕粉，菌落总数、大肠菌群项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“农家手工坊”(视频号“小荷家藕粉”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12502553-13,微信平台“藕乡农家纯藕粉”（视频号“藕乡农家纯藕粉”）,Seller / operator,手削纯藕粉,,,Disposal / follow-up,2025-11-18,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12502553.html,data/raw/multisource/disposal_12502553.html,"六、微信平台“藕乡农家纯藕粉”（视频号“藕乡农家纯藕粉”）经营的手削纯藕粉
+
+　　微信平台“藕乡农家纯藕粉”（视频号“藕乡农家纯藕粉”）经营的手削纯藕粉，菌落总数项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“藕乡农家纯藕粉”(视频号“藕乡农家纯藕粉”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12502553-15,微信平台“汉上江塬食品有限公司”（视频号“陕西美食琳琳”）,Seller / operator,汉中米皮,,,Disposal / follow-up,2025-11-18,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12502553.html,data/raw/multisource/disposal_12502553.html,"七、微信平台“汉上江塬食品有限公司”（视频号“陕西美食琳琳”）经营的汉中米皮
+
+　　微信平台“汉上江塬食品有限公司”（视频号“陕西美食琳琳”）经营的汉中米皮，菌落总数项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“汉上江塬食品有限公司”(视频号“陕西美食琳琳”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12502553-17,微信平台“睡觉这件事吧”（视频号“小玉爆爆爆爆”）,Seller / operator,竹盐枇杷干,,,Disposal / follow-up,2025-11-18,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12502553.html,data/raw/multisource/disposal_12502553.html,"八、微信平台“睡觉这件事吧”（视频号“小玉爆爆爆爆”）经营的竹盐枇杷干
+
+　　微信平台“睡觉这件事吧”（视频号“小玉爆爆爆爆”）经营的竹盐枇杷干，甜蜜素(以环己基氨基磺酸计)、二氧化硫残留量项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“睡觉这件事吧”(视频号“小玉爆爆爆爆”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12483120-3,微信平台“佐顿小梦卖场店”,Seller / operator,贵州王子酒（酱香型白酒）,,,Risk control,2025-11-10,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12483120.html,data/raw/multisource/disposal_12483120.html,"一、微信平台“佐顿小梦卖场店”销售的贵州王子酒（酱香型白酒）
+
+　　微信平台“佐顿小梦卖场店”(视频号“八大名酒”)销售的贵州王子酒（酱香型白酒）（标称生产企业为宿迁市洋河镇旭洋酒厂），酒精度不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为江苏宿迁苏格之星酒业有限公司，注册地址为宿迁市洋河新区洋河镇仓集片区学校村三组62号。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“佐顿小梦卖场店”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12483120-5,微信平台“中膳百龄”,Seller / operator,有机花生油,,,Risk control,2025-11-10,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12483120.html,data/raw/multisource/disposal_12483120.html,"二、微信平台“中膳百龄”销售的有机花生油
+
+　　微信平台“中膳百龄”(视频号“食养生活日记”)销售的有机花生油（标称生产企业为德州易达榨油厂），酸价(KOH)、亚麻酸(C18:3)、花生一烯酸(C20:1)不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为重庆轻百健康科技有限公司，注册地址为重庆市渝北区仙桃街道腾芳大道10号1幢2楼2-C-151。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。
+
+　　不合格食品委托生产者山东一正有机农牧股份有限公司在法定期限内提出了采样操作异议申请，目前异议正在办理中。不合格食品经营者重庆轻百健康科技有限公司已由所在地重庆市渝北区市场监督管理局开展调查。",,,,微信平台“中膳百龄”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12472857-5,深圳前海北辰恒星供应链管理有限公司委托,Manufacturer,冻干水果酸奶溶豆水果原味（活力小溶豆）（方便食品）,GJC25000000001945733ZX,,Risk control,2025-11-04,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12472857.html,data/raw/multisource/disposal_12472857.html,"二、深圳前海北辰恒星供应链管理有限公司委托生产的冻干水果酸奶溶豆水果原味（活力小溶豆）（方便食品）
+
+　　（一）国家市场监督管理总局委托河北省食品检验研究院抽检的深圳前海北辰恒星供应链管理有限公司委托生产的冻干水果酸奶溶豆水果原味（活力小溶豆）（方便食品）【抽样单编号：GJC25000000001945733ZX,规格型号：18g（4.5g×4）/盒，生产日期：2025年7月20日，标称生产企业名称：日照长荣生物科技有限公司】，铅(以Pb计)项目不符合Q/CR 0005S-2024《其他方便食品》要求。
+
+　　（二）2025年9月19日，深圳市市场监督管理局南山监管局向当事企业深圳前海北辰恒星供应链管理有限公司送达不合格检验报告并开展现场检查。深圳前海北辰恒星供应链管理有限公司委托日照长荣生物科技有限公司生产该批次不合格产品共1608盒，已全部销售，已按要求启动召回程序。日照长荣生物科技有限公司在法定期限内对该抽检结果提出复检申请，目前正在受理中。深圳市市场监督管理局南山监管局已责令深圳前海北辰恒星供应链管理有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GJC25000000001945733ZX,,,深圳前海北辰恒星供应链管理有限公司委托,,,,Manufacturer; not assigned to restaurant,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12472857-7,深圳昊晟天成科技有限公司,Seller / operator,酸枣仁百合茯苓茶,GBJ25000000650230404GZ,,Risk control,2025-11-04,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12472857.html,data/raw/multisource/disposal_12472857.html,"三、深圳昊晟天成科技有限公司销售的酸枣仁百合茯苓茶
+
+　　（一）国家市场监督管理总局委托重庆市食品药品检验检测研究院抽检的深圳昊晟天成科技有限公司在拼多多平台店铺“同源御养健康优选”上销售的酸枣仁百合茯苓茶【抽样单编号:GBJ25000000650230404GZ，规格型号：150克（5克×30包）/盒，生产日期：2025年6月2日，标称生产企业名称：安徽博瑞堂生物科技有限公司】，霉菌项目不符合Q/BRT 0003S-2023《代用茶》要求。
+
+　　（二）2025年9月18日，深圳市市场监督管理局宝安监管局向当事企业深圳昊晟天成科技有限公司送达不合格检验报告并开展现场检查。该批次不合格产品由厂家直接发货，当事企业未直接进货，已销售12盒，全部被抽检使用。深圳昊晟天成科技有限公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局宝安监管局已责令深圳昊晟天成科技有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GBJ25000000650230404GZ,,,深圳昊晟天成科技有限公司,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12439340-3,深圳市罗湖区唐记生鲜水产商行,Seller / operator,白芷约50g/份,GBJ25000000602231535ZX,深市监罗处罚〔2025〕东门110号,Disposal / follow-up,2025-10-16,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12439340.html,data/raw/multisource/disposal_12439340.html,"一、深圳市罗湖区唐记生鲜水产商行销售的白芷约50g/份
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市罗湖区唐记生鲜水产商行销售的白芷约50g/份（白芷）（抽样单编号：GBJ25000000602231535ZX，购进日期：2025年6月18日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市罗湖区唐记生鲜水产商行销售不合格白芷的行为违反了《中华人民共和国食品安全法》第三十四条第一款第四项的规定。依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项和《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第一款、第三十二条第一款第一项的规定，深圳市市场监督管理局罗湖监管局责令其立即改正违法行为并处以下行政处罚：1.没收违法所得71.45元；2.罚款5000元（行政处罚决定书编号：深市监罗处罚〔2025〕东门110号）。",GBJ25000000602231535ZX,,,深圳市罗湖区唐记生鲜水产商行,1,SZD-d6e08e373e60d4c7cd01,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12439340-5,微信平台“佐佑食品”（视频号“悦悦爱生活618”）,Seller / operator,兰花豆,,,Disposal / follow-up,2025-10-16,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12439340.html,data/raw/multisource/disposal_12439340.html,"二、微信平台“佐佑食品”（视频号“悦悦爱生活618”）经营的兰花豆
+
+　　微信平台“佐佑食品”（视频号“悦悦爱生活618”）经营的兰花豆，二氧化硫残留量项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“佐佑食品”(视频号“悦悦爱生活618”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12439340-7,微信平台“德州奇香食品有限公司”（视频号“好物分享优选官”）,Seller / operator,枸杞嫩姜芽（酱腌菜）,,,Disposal / follow-up,2025-10-16,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12439340.html,data/raw/multisource/disposal_12439340.html,"三、微信平台“德州奇香食品有限公司”（视频号“好物分享优选官”）经营的枸杞嫩姜芽（酱腌菜）
+
+　　微信平台“德州奇香食品有限公司”（视频号“好物分享优选官”）经营的枸杞嫩姜芽（酱腌菜），二氧化硫残留量项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“德州奇香食品有限公司”(视频号“好物分享优选官”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12439340-9,微信平台“济仁滋补食养”（视频号“小唐人幸福饮食指南”）,Seller / operator,菊苣桑叶苦瓜粉（方便食品）,,,Disposal / follow-up,2025-10-16,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12439340.html,data/raw/multisource/disposal_12439340.html,"四、微信平台“济仁滋补食养”（视频号“小唐人幸福饮食指南”）经营的菊苣桑叶苦瓜粉（方便食品）
+
+　　微信平台“济仁滋补食养”（视频号“小唐人幸福饮食指南”）经营的菊苣桑叶苦瓜粉（方便食品），铅(以Pb计)、大肠菌群、霉菌项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“济仁滋补食养”(视频号“小唐人幸福饮食指南”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12439340-11,微信平台“农聚坊宁波食品店”（视频号“皮皮教做菜”）,Seller / operator,梅干菜,,,Disposal / follow-up,2025-10-16,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12439340.html,data/raw/multisource/disposal_12439340.html,"五、微信平台“农聚坊宁波食品店”（视频号“皮皮教做菜”）经营的梅干菜
+
+　　微信平台“农聚坊宁波食品店”（视频号“皮皮教做菜”）经营的梅干菜，铅(以Pb计)项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述食品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“农聚坊宁波食品店”(视频号“皮皮教做菜”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12439340-13,深圳市罗湖区汉升冰鲜鱼档,Seller / operator,白芷,GBJ25000000602231522ZX,深市监罗处罚〔2025〕东门109号,Disposal / follow-up,2025-10-16,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12439340.html,data/raw/multisource/disposal_12439340.html,"六、深圳市罗湖区汉升冰鲜鱼档销售的白芷
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市罗湖区汉升冰鲜鱼档销售的白芷50g（白芷）（抽样单编号：GBJ25000000602231522ZX，购进日期：2025年6月18日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市罗湖区汉升冰鲜鱼档销售不合格白芷的行为违反了《中华人民共和国食品安全法》第三十四条第一款第四项的规定。依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项和《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第一款、第三十二条第一款第一项的规定，深圳市市场监督管理局罗湖监管局责令其立即改正违法行为并处以下行政处罚：1.没收违法所得39元；2.罚款5000元（行政处罚决定书编号：深市监罗处罚〔2025〕东门109号）。",GBJ25000000602231522ZX,,,深圳市罗湖区汉升冰鲜鱼档,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12428567-3,深圳市南山区深佬蔬菜档（个体工商户）,Seller / operator,散装精选白芷,GBJ25000000602231540ZX,深市监南处罚〔2025〕南山156号,Disposal / follow-up,2025-10-11,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12428567.html,data/raw/multisource/disposal_12428567.html,"一、深圳市南山区深佬蔬菜档（个体工商户）销售的散装精选白芷
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市南山区深佬蔬菜档（个体工商户）销售的散装精选白芷（抽样单编号：GBJ25000000602231540ZX，购进日期：2025年6月18日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市南山区深佬蔬菜档（个体工商户）销售不合格白芷的行为，违反了《中华人民共和国食品安全法》第三十四条第（四）项的规定。鉴于当事人初次违法，货值金额不足2000元，已主动改正违法行为，危害后果轻微，依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项，《中华人民共和国行政处罚法》第五条第二款、第六条、第三十二条第（一)项的规定，深圳市市场监督管理局南山监管局责令深圳市南山区深佬蔬菜档（个体工商户）立即改正违法行为并处以下行政处罚：1.罚款500元;2.没收违法所得123.9元（行政处罚决定书编号：深市监南处罚〔2025〕南山156号）。",GBJ25000000602231540ZX,,,深圳市南山区深佬蔬菜档(个体工商户),2,SZD-38d5682795220fd9954c,,Ambiguous name; review required,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12428567-5,深圳市南山区邻家鲜选便利店（个体工商户）,Seller / operator,白芷粉,GBJ25000000602231525ZX,深市监南处罚〔2025〕南山155号,Disposal / follow-up,2025-10-11,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12428567.html,data/raw/multisource/disposal_12428567.html,"二、深圳市南山区邻家鲜选便利店（个体工商户）销售的白芷粉
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市南山区邻家鲜选便利店（个体工商户）销售的【现磨】白芷粉（抽样单编号：GBJ25000000602231525ZX，购进日期：2025年6月18日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市南山区邻家鲜选便利店（个体工商户）销售不合格白芷的行为，违反了《中华人民共和国食品安全法》第三十四条第（四）项的规定。鉴于当事人初次违法，货值金额不足2000元，已主动改正违法行为，危害后果轻微，依据《中华人民共和国食品安全法》第一百二十四条第一款第（三）项，《中华人民共和国行政处罚法》第五条第二款、第六条、第三十二条第（一)项的规定，深圳市市场监督管理局南山监管局责令深圳市南山区邻家鲜选便利店（个体工商户）立即改正违法行为并处以下行政处罚：1.罚款500元;2.没收违法所得245.42元（行政处罚决定书编号：深市监南处罚〔2025〕南山155号）。",GBJ25000000602231525ZX,,,深圳市南山区邻家鲜选便利店(个体工商户),1,SZD-4e96728c19ab1148d193,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12428567-7,微信平台“尚元祥滋补养生”（视频号“尚元祥滋补号”）,Seller / operator,伏湿膏,,,Disposal / follow-up,2025-10-11,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12428567.html,data/raw/multisource/disposal_12428567.html,"三、微信平台“尚元祥滋补养生”（视频号“尚元祥滋补号”）经营的伏湿膏
+
+　　微信平台“尚元祥滋补养生”（视频号“尚元祥滋补号”）经营的伏湿膏，山梨酸及其钾盐(以山梨酸计)项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“尚元祥滋补养生”(视频号“尚元祥滋补号”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12428567-9,微信平台“新耀食品店”（视频号“富贵康健食品”）,Seller / operator,元气四宝豆浆粉,,,Disposal / follow-up,2025-10-11,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12428567.html,data/raw/multisource/disposal_12428567.html,"四、微信平台“新耀食品店”（视频号“富贵康健食品”）经营的元气四宝豆浆粉
+
+　　微信平台“新耀食品店”（视频号“富贵康健食品”）经营的元气四宝豆浆粉，大肠菌群项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“新耀食品店”(视频号“富贵康健食品”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12428567-11,微信平台“味派丝享食品店”（视频号“味派丝享”）,Seller / operator,冬瓜糖,,,Disposal / follow-up,2025-10-11,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12428567.html,data/raw/multisource/disposal_12428567.html,"五、微信平台“味派丝享食品店”（视频号“味派丝享”）经营的冬瓜糖
+
+　　微信平台“味派丝享食品店”（视频号“味派丝享”）经营的冬瓜糖，二氧化硫残留量项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。
+
+　　不合格食品标称生产企业揭西县欢达食品厂在法定期限内提出了样品真实性异议申请。2025年7月16日，广东省市场监督管理局对该申请作出异议认可。不合格食品经营者揭阳妍之有理食品有限公司已由所在地揭西县市场监督管理局调查处置。",,,,微信平台“味派丝享食品店”(视频号“味派丝享”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12428567-13,微信平台“尾巴星球优选”（视频号“高宅有好茶”）,Seller / operator,桂花酸梅汤（代用茶）,,,Disposal / follow-up,2025-10-11,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12428567.html,data/raw/multisource/disposal_12428567.html,"六、微信平台“尾巴星球优选”（视频号“高宅有好茶”）经营的桂花酸梅汤（代用茶）
+
+　　微信平台“尾巴星球优选”（视频号“高宅有好茶”）经营的桂花酸梅汤（代用茶），霉菌项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。",,,,微信平台“尾巴星球优选”(视频号“高宅有好茶”),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12428567-15,深圳市山安餐饮管理有限公司,Seller / operator,淡水回头鱼,GJC25000000602230661ZX,深市监华处罚〔2025〕民治142号,Disposal / follow-up,2025-10-11,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12428567.html,data/raw/multisource/disposal_12428567.html,"七、深圳市山安餐饮管理有限公司销售的淡水回头鱼
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市山安餐饮管理有限公司销售的淡水回头鱼（抽样单编号：GJC25000000602230661ZX，购进日期：2025年4月17日），孔雀石绿项目不符合农业农村部公告 第250号《食品动物中禁止使用的药品及其他化合物清单》要求。
+
+　　（二）经查明，深圳市山安餐饮管理有限公司销售不合格食品的行为违反了《中华人民共和国食品安全法》第三十四条第一款第（一）项的规定。依据《中华人民共和国行政处罚法》第五条第二款、第六条、第二十九条、第三十二条第（一）项以及《中华人民共和国食品安全法》第一百二十三条第一款第一项的规定，深圳市市场监督管理局龙华监管局责令深圳市山安餐饮管理有限公司立即改正违法行为并处以下行政处罚：1.没收违法所得568.8元；2.罚款2000元；3.对深圳市山安餐饮管理有限公司食品安全第一责任人处罚款金额百分之十，即200元罚款（行政处罚决定书编号：深市监华处罚〔2025〕民治142号）。",GJC25000000602230661ZX,,,深圳市山安餐饮管理有限公司,1,SZD-4c59b6d04df977d2d6da,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12412270-3,深圳市福田区嘉隆鑫干货批发行,Seller / operator,白云白芷调味去腥 50g,GBJ25000000602231537ZX,,Disposal / follow-up,2025-09-26,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12412270.html,data/raw/multisource/disposal_12412270.html,"一、深圳市福田区嘉隆鑫干货批发行销售的白云白芷调味去腥 50g
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市福田区嘉隆鑫干货批发行销售的白云白芷调味去腥 50g（白芷） （抽样单编号：GBJ25000000602231537ZX，购进日期：2025年 6月 18日），二氧化硫残留量项目不符合 GB2760- 2024《食品安全国家标准食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市福田区嘉隆鑫干货批发行销售不合格白芷的行为违反了《食用农产品市场销售质量安全监督管理办法》第十五条第一款、《中华人民共和国食品安全法》第三十四条第（四）项的规定。鉴于当事人首次被发现实施此类违法行为，参照《市场监管行政违法行为首违不罚清单(一)》中关于第4点规定符合免罚条件的，依据《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第一款、第三十三条第一款、《食用农产品市场销售质量安全监督管理办法》第四十二条及《中华人民共和国食品安全法》第一百二十四条第一款第（三）项的规定，深圳市市场监督管理局福田监管局责令深圳市福田区嘉隆鑫干货批发行立即改正违法行为，免予行政处罚（不予行政处罚决定书编号：深市监福不罚〔2025〕梅林 12号）。",GBJ25000000602231537ZX,,,深圳市福田区嘉隆鑫干货批发行,1,SZD-73fb673b17776aae0af3,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12412270-5,深圳市福田区精选海鲜店（个体工商户）,Seller / operator,散称白芷 50g/份,GBJ25000000602231520ZX,,Disposal / follow-up,2025-09-26,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12412270.html,data/raw/multisource/disposal_12412270.html,"二、深圳市福田区精选海鲜店（个体工商户）销售的散称白芷 50g/份
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市福田区精选海鲜店（个体工商户）销售的散称白芷 50g/份（白芷） （抽样单编号：GBJ25000000602231520ZX，购进日期：2025年 6月 18日），二氧化硫残留量项目不符合 GB2760- 2024《食品安全国家标准食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市福田区精选海鲜店（个体工商户）销售不合格白芷的行为违反了《食用农产品市场销售质量安全监督管理办法》第十五条第一款、《中华人民共和国食品安全法》第三十四条第（四）项的规定。鉴于当事人首次被发现实施此类违法行为，参照《市场监管行政违法行为首违不罚清单(一)》中关于第4点规定符合免罚条件的，依据《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第一款、第三十三条第一款、《食用农产品市场销售质量安全监督管理办法》第四十二条及《中华人民共和国食品安全法》第一百二十四条第一款第（三）项的规定，深圳市市场监督管理局福田监管局责令深圳市福田区精选海鲜店（个体工商户）立即改正违法行为，免予行政处罚（不予行政处罚决定书编号：深市监福不罚〔2025〕梅林13号）。",GBJ25000000602231520ZX,,,深圳市福田区精选海鲜店(个体工商户),,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12412270-7,贝弗利贸易（深圳）有限公司委托生产和,Seller / operator,伏湿膏,GBJ25000000201734405ZX,深市监龙处罚〔2025〕横岗 115号,Disposal / follow-up,2025-09-26,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12412270.html,data/raw/multisource/disposal_12412270.html,"三、贝弗利贸易（深圳）有限公司委托生产和销售的伏湿膏
+
+　　（一）国家市场监督管理总局委托沈阳市食品药品检验所抽检的贝弗利贸易（深圳）有限公司委托生产与销售的伏湿膏（抽样单编号：GBJ25000000201734405ZX,规格型号：220g/盒，生产日期：2025年 5月 18日，标称生产企业名称：安徽本草怡堂健康科技有限公司），菌落总数项目不符合 Q/BCYT0009S- 2024《方便冲调制品》要求。
+
+　　（二）经查明，贝弗利贸易（深圳）有限公司委托生产与销售不合格食品伏湿膏的行为，违反了《深圳经济特区产品质量管理条例》第二十五条的规定。依据《深圳经济特区产品质量管理条例》第五十七条的规定，深圳市市场监督管理局龙岗监管局责令贝弗利贸易（深圳）有限公司立即改正违法行为并处以下行政处罚：1.没收违法所得 1918.7元；2.罚款 11730.12元（行政处罚决定书编号：深市监龙处罚〔2025〕横岗 115号）。",GBJ25000000201734405ZX,,,贝弗利贸易(深圳)有限公司委托生产和,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12412270-11,深圳市福田区彭小同商店,Seller / operator,（精选）白芷片大料约50g,GBJ25000000602231518ZX,,Disposal / follow-up,2025-09-26,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12412270.html,data/raw/multisource/disposal_12412270.html,"五、深圳市福田区彭小同商店销售的（精选）白芷片大料约50g
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市福田区彭小同商店销售的（精选）白芷片大料约 50g（白芷） （抽样单编号：GBJ25000000602231518ZX，购进日期：2025年 6月 18日），二氧化硫残留量项目不符合 GB2760- 2024《食品安全国家标准食品添加剂使用标准》要求。
+
+　　（二）经查明，深圳市福田区彭小同商店销售不合格白芷的行为违反了《食用农产品市场销售质量安全监督管理办法》第十五条第一款、《中华人民共和国食品安全法》第三十四条第（四）项的规定。鉴于当事人首次被发现实施此类违法行为，参照《市场监管行政违法行为首违不罚清单(一)》中关于第4点规定符合免罚条件的，依据《中华人民共和国行政处罚法》第五条第二款、第六条、第二十八条第一款、第三十三条第一款、《食用农产品市场销售质量安全监督管理办法》第四十二条及《中华人民共和国食品安全法》第一百二十四条第一款第（三）项的规定，深圳市市场监督管理局福田监管局责令深圳市福田区彭小同商店立即改正违法行为，免予行政处罚（不予行政处罚决定书编号：深市监福不罚[2025]莲花 5号）。",GBJ25000000602231518ZX,,,深圳市福田区彭小同商店,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12412270-13,微信平台“豫臣五谷食养现磨谷物店”,Seller / operator,种子循环粉（3号）,,,Disposal / follow-up,2025-09-26,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12412270.html,data/raw/multisource/disposal_12412270.html,"六、微信平台“豫臣五谷食养现磨谷物店”销售的种子循环粉（3号）
+
+　　微信平台“豫臣五谷食养现磨谷物店” （视频号“豫臣磨坊专注五谷食养”）销售的种子循环粉（3号） （标称生产企业为河南省皓一泽食品有限公司），大肠菌群不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。
+
+　　不合格食品标称生产企业河南省皓一泽食品有限公司在法定期限内提出了样品真实性异议申请。2025年 7月 25日，河南省市场监督管理局对该申请作出异议认可。不合格食品经营者郑州市金水区豫臣粮油店已由所在地郑州市金水区市场监督管理局开展调查。",,,,微信平台“豫臣五谷食养现磨谷物店”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12357100-3,微信平台“亿味康工厂店”,Seller / operator,鲜灵芝精粹液,,,Risk control,2025-09-02,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12357100.html,data/raw/multisource/disposal_12357100.html,"一、微信平台“亿味康工厂店”销售的鲜灵芝精粹液
+
+　　微信平台“亿味康工厂店”(视频号“亿味康源头工厂”)销售的鲜灵芝精粹液（标称生产企业为安徽庆颐健康产业发展有限公司），苋菜红、日落黄不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为郑州智霞电子科技有限公司，注册地址为河南自贸试验区郑州片区（经开）第二大街58号兴华科技产业园A座605室。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“亿味康工厂店”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12357100-5,深圳市欧伊俪化妆品有限公司,Seller / operator,益生元西梅纤维果饮,GJC25000000606433354ZX,,Risk control,2025-09-02,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12357100.html,data/raw/multisource/disposal_12357100.html,"二、深圳市欧伊俪化妆品有限公司销售的益生元西梅纤维果饮
+
+　　（一）国家市场监督管理总局委托广州检验检测认证集团有限公司抽检的深圳市欧伊俪化妆品有限公司销售的益生元西梅纤维果饮（抽样单编号：GJC25000000606433354ZX，规格型号：150mL（30mL×5袋）/盒，生产日期：2025年5月6日，标称生产企业名称：亳州市强身堂生物科技有限公司），安赛蜜项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求,菌落总数项目不符合GB 7101-2022《食品安全国家标准 饮料》要求。
+
+　　（二）2025年7月7日，深圳市市场监督管理局宝安监管局向当事企业深圳市欧伊俪化妆品有限公司送达不合格检验报告并开展现场检查。深圳市欧伊俪化妆品有限公司购进该批次不合格产品30盒，已销售25盒，退回生产厂家5盒，已按要求启动召回程序。深圳市欧伊俪化妆品有限公司在法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局宝安监管局已责令深圳市欧伊俪化妆品有限公司进行整改，并依法对该企业立案调查，目前该案件正在办理中。",GJC25000000606433354ZX,,,深圳市欧伊俪化妆品有限公司,1,SZD-a38033553386e7f2ed60,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12331249-3,微信平台“火辣辣东北特产”,Seller / operator,香菜小黄瓜（盐渍菜）,,,Disposal / follow-up,2025-08-14,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12331249.html,data/raw/multisource/disposal_12331249.html,"一、微信平台“火辣辣东北特产”销售的香菜小黄瓜（盐渍菜）
+
+　　微信平台“火辣辣东北特产”（视频号“火辣辣东北美食”）销售的香菜小黄瓜（盐渍菜），大肠菌群项目不符合规定。经查明，微信平台（深圳市腾讯计算机系统有限公司）能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件，已履行法定义务。深圳市市场监督管理局南山监管局依法监督微信平台对上述不合格食品进行网络下架删除处理。
+
+　　不合格食品标称生产者黑龙江省绥化市肇东市老咸家食品有限公司在法定期限内提出了样品真实性异议申请。2025年7月10日，黑龙江省市场监督管理局对该申请作出异议认可。不合格食品经营者肇东市弈坤食用农产品店（个体工商户）已由所在地肇东市市场监督管理局调查处置。",,,,微信平台“火辣辣东北特产”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12330788-3,微信平台“周到哥食品”,Seller / operator,去皮去核枣,,,Risk control,2025-08-14,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12330788.html,data/raw/multisource/disposal_12330788.html,"一、微信平台“周到哥食品”销售的去皮去核枣
+
+　　微信平台“周到哥食品”（视频号“子涵瘦饱饱”）销售的去皮去核枣（标称生产企业为河北周到哥食品有限公司），山梨酸及其钾盐(以山梨酸计)不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为沧州静美商贸有限公司，注册地址为河北省沧州市献县高官镇支家坞村425号。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“周到哥食品”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12330788-5,微信平台“汉上江塬食品有限公司”,Seller / operator,汉中米皮,,,Risk control,2025-08-14,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12330788.html,data/raw/multisource/disposal_12330788.html,"二、微信平台“汉上江塬食品有限公司”销售的汉中米皮
+
+　　微信平台“汉上江塬食品有限公司”（视频号“陕西美食琳琳”）销售的汉中米皮（标称生产企业为汉中汉上江源食品有限公司），菌落总数不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为汉中汉上江源食品有限公司，注册地址为陕西省汉中市城固县上元观镇干七路门面房。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“汉上江塬食品有限公司”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12330788-7,深圳市宝安区航城街道曹雄郎蔬菜档,Seller / operator,干货白芷,GBJ25000000602231532ZX,,Risk control,2025-08-14,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12330788.html,data/raw/multisource/disposal_12330788.html,"三、深圳市宝安区航城街道曹雄郎蔬菜档销售的干货白芷
+
+　　（一）国家市场监督管理总局委托华测检测认证集团股份有限公司抽检的深圳市宝安区航城街道曹雄郎蔬菜档销售的干货白芷（抽样单编号：GBJ25000000602231532ZX，购进日期：2025年6月8日），二氧化硫残留量项目不符合GB 2760-2024《食品安全国家标准 食品添加剂使用标准》要求。
+
+　　（二）2025年6月24日，深圳市市场监督管理局宝安监管局向当事企业深圳市宝安区航城街道曹雄郎蔬菜档送达不合格报告并开展现场检查。经查，现场未发现该抽检批次不合格产品。深圳市宝安区航城街道曹雄郎蔬菜档共购进干货白芷3斤，全部被抽检使用。深圳市宝安区航城街道曹雄郎蔬菜档法定期限内未对该抽检结果提出复检申请。深圳市市场监督管理局宝安监管局已对深圳市宝安区航城街道曹雄郎蔬菜档进行立案调查，拟将案件线索移送给东莞市市场监督管理局，目前该案件正在办理中。",GBJ25000000602231532ZX,,,深圳市宝安区航城街道曹雄郎蔬菜档,1,SZD-c1fcbe91f9cf7d33d3d8,,Unique-name candidate; address not verified,Role derived from official section heading; name-only candidates never enter outlet evidence automatically
+SZ-disposal-12330788-9,微信平台“农聚坊宁波食品店”,Seller / operator,梅干菜,,,Risk control,2025-08-14,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12330788.html,data/raw/multisource/disposal_12330788.html,"四、微信平台“农聚坊宁波食品店”销售的梅干菜
+
+　　微信平台“农聚坊宁波食品店”（视频号“皮皮教做菜”）销售的梅干菜（标称生产企业为浙江备得福食品有限公司），铅(以Pb计)不符合规定。深圳市市场监督管理局南山监管局向微信平台（深圳市腾讯计算机系统有限公司）送达检验报告，并开展现场检查。经查，经营企业为宁波农聚坊科技有限公司，注册地址为浙江省余姚市黄家埠镇横塘村四塘江北125号（自主申报）。深圳市腾讯计算机系统有限公司能够提供上述产品销售企业的《营业执照》《食品经营许可证》复印件。根据《中华人民共和国电子商务法》第三十八条、《网络交易监督管理办法》第五十二条，深圳市腾讯计算机系统有限公司对微信平台内经营者资质已履行法定义务，并已对微信平台上的当事产品做下架删除处理。",,,,微信平台“农聚坊宁波食品店”,,,,Unmatched,Role derived from official section heading; name-only candidates never enter outlet evidence automatically

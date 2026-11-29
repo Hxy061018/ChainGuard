@@ -1,0 +1,3 @@
+﻿city,as_of,features_through,candidate_records,budget_hours,task_hours,selected_records,planned_hours,unused_hours,estimated_positive,estimated_precision,selected_districts,candidate_districts,boundary_probability,optimization_model_id
+new_york,2026-01-01,2025-12-25,19248,36,3,12,36,0,9.4870848619502723,0.79059040516252266,3,5,0.78523712971622672,CG_HOURS_PRED_1.0.0
+shenzhen,2026-10-31,2026-10-24,126806,36,3,12,36,0,9.6386188028238955,0.80321823356865796,1,11,0.80284970045401982,CG_HOURS_PRED_1.0.0
